@@ -2,17 +2,18 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <title>Карта автомоек «Портал»</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-<link rel="stylesheet" href="map.css">
+<link rel="stylesheet" href="map.css?v=5c49a959e984">
 <script defer src="leaflet/leaflet.js"></script>
-<script defer src="data.js"></script>
-<script defer src="map.js"></script>
+<script defer src="data.js?v=bd7e6699ecc9"></script>
+<script defer src="map.js?v=8ca3267c80ca"></script>
 </head>
-<body>
+<body class="map-app">
 <header>
   <div><h1>Карта автомоек «Портал»</h1><p id="summary"></p></div>
   <nav aria-label="Файлы проекта">
@@ -21,8 +22,8 @@
     <a href="method.html">Источники и метод</a>
   </nav>
 </header>
-<main>
-  <aside>
+<main id="workspace" data-panel="map">
+  <aside id="address-panel" aria-label="Адреса моек">
     <div class="filters">
       <label>Адрес или номер <input id="search" type="search" placeholder="Например, Носовихинское"></label>
       <div class="filter-row">
@@ -40,16 +41,27 @@
     </div>
     <ol id="results" aria-label="Список адресов"></ol>
   </aside>
-  <section class="map-section" aria-label="Карта и карточка автомойки">
+  <section id="map-panel" aria-label="Карта автомоек">
     <div id="map" aria-label="Интерактивная карта"></div>
+    <div class="map-tools">
+      <button type="button" id="expand" aria-pressed="false">Развернуть карту</button>
+    </div>
     <div id="legend" aria-label="Условные обозначения">
       <span><i class="flag"></i>Попадание в слой РГИС</span>
       <span><i class="wash"></i>Мойка</span>
       <span><i class="home"></i>Жилое здание по OSM</span>
       <span><i class="distance"></i>Линия замера</span>
     </div>
-    <article id="detail" aria-live="polite"><p>Выберите мойку. Карточка покажет расстояние, геометрию проверки и ссылки на источники.</p></article>
+  </section>
+  <section id="detail-panel" aria-label="Карточка автомойки">
+    <button type="button" id="close-detail">Закрыть карточку</button>
+    <article id="detail" tabindex="-1"><p>Выберите мойку на карте или в списке.</p></article>
   </section>
 </main>
+<nav class="panel-switch" aria-label="Панели карты">
+  <button type="button" data-panel="addresses" aria-controls="address-panel" aria-pressed="false">Адреса</button>
+  <button type="button" data-panel="map" aria-controls="map-panel" aria-pressed="true">Карта</button>
+  <button type="button" data-panel="detail" aria-controls="detail-panel" aria-pressed="false">Карточка</button>
+</nav>
 </body>
 </html>

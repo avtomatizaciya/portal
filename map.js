@@ -87,6 +87,13 @@ const rgis = "https://rgis.mosreg.ru/v3/#/map";
 const nspd = "https://nspd.gov.ru/map";
 const numberInRussian = new Intl.NumberFormat("ru", {maximumFractionDigits: 1});
 const nearby = limit => site => (site.geometry.nearest?.metres ?? Infinity) <= limit;
+const addressOf = site => site.fieldCheck?.displayAddress || site.address;
+const ringsOf = building => [building.ring, ...(building.holes || [])];
+const measureFrom = {
+  point: "от адресной точки",
+  whole: "от общего здания",
+  footprint: "от контура мойки",
+};
 const hasHits = (...ids) => site => ids.some(id => site.zones[id].hits.length);
 const zonesChecked = site => Object.values(site.zones).every(zone => zone.url &&
   (zone.hits.length || zone.state.startsWith("Пересечения с возвращёнными") ||
@@ -106,7 +113,7 @@ const filters = {
   },
   residential50: {
     title: "50 м: ориентир для моек V класса",
-    text: "Показаны адреса, где по карте до жилья 50 м или меньше. Федеральный СанПиН относит к V классу мойки до пяти постов внутри капитального здания без обслуживания машин снаружи. Для моек до двух постов с наружными работами есть отдельные условия. Размер зоны конкретной мойки проверяют по документам.",
+    text: "Показаны замеры в пределах 50 м. В карточке указано, откуда измеряли: от контура мойки, общего здания или адресной точки. Для общего здания это нижняя оценка расстояния от боксов внутри него. Санитарный ориентир зависит от числа постов и наружных работ.",
     source: ["СанПиН, п. 7.1, 12.5.7 и 12.5.13", sanitaryRules],
     match: nearby(50), sortByDistance: true,
   },
@@ -118,13 +125,13 @@ const filters = {
   },
   szz50: {
     title: "50 м по опубликованной конфигурации",
-    text: "Сверка охватывает 27 адресов в пределах 100 м до жилья. Здесь показаны мойки с опубликованным числом боксов до пяти, для которых 50 м можно проверить как предварительный ориентир. Условие применения и источник указаны в карточке.",
+    text: "Здесь показаны мойки с опубликованным числом боксов до пяти, для которых 50 м можно проверить как предварительный ориентир. Условие применения, источник и измеренное расстояние указаны в карточке.",
     source: ["СанПиН, п. 7.1, 12.5.7 и 12.5.13", sanitaryRules],
     match: site => site.postCheck?.criterion === "50", sortByDistance: true,
   },
   szz100: {
     title: "100 м при числе моечных постов свыше пяти",
-    text: "По 27 адресам рядом с жильём сведений о шести и более постах не найдено. Поиск по расстоянию «жильё в пределах 100 м» показывает все 27 независимо от числа постов.",
+    text: "Среди адресов, проверенных по числу постов, сведений о шести и более постах не найдено. Фильтр «жильё в пределах 100 м» работает по измеренному расстоянию.",
     source: ["СанПиН, п. 7.1 и 12.4.5", sanitaryRules],
     match: site => site.postCheck?.criterion === "100", sortByDistance: true,
   },
@@ -206,7 +213,9 @@ function postAssessment(site, parent) {
     "Моечных боксов по странице сети: " + check.bays + ".";
   element("p", bays + " Роботов по значку карты: " + site.robots + ".", block);
   const distance = site.geometry.nearest.metres;
-  const estimate = "По карте до жилья примерно " + numberInRussian.format(distance) + " м.";
+  const from = measureFrom[site.geometry.scope];
+  const estimate = "По карте до жилья примерно " + numberInRussian.format(distance) + " м" +
+    (from ? " " + from : "") + ".";
   element("p", estimate, block);
   if (check.note) element("p", check.note, block);
   if (check.criterion === "50") {
@@ -226,6 +235,32 @@ function postAssessment(site, parent) {
   link(sources, "Отзывы о работе боксов", check.observation);
 }
 
+function fieldAssessment(site, parent) {
+  const check = site.fieldCheck;
+  const {nearest, scope, wash} = site.geometry;
+  element("h3", "Фото, кадастр и повторный замер", parent);
+  const block = element("section", null, parent);
+  block.className = "post-assessment field-assessment";
+  element("p", "Проверено " + check.date, block).className = "meta";
+  element("p", check.facade, block);
+  element("p", check.cadastre, block);
+  const measurement = "Ближайшее выявленное жильё: " +
+    (nearest.address || nearest.name || "контур OSM без адреса") + ". Прежний замер " +
+    numberInRussian.format(check.previousMetres) + " м, повторный замер ≈ " +
+    numberInRussian.format(nearest.metres) + " м " + measureFrom[scope] + ".";
+  element("p", measurement, block);
+  if (scope === "whole") {
+    element("p", "Это нижняя картографическая оценка для боксов внутри здания. Граница наружных работ неизвестна.", block);
+  }
+  element("p", "Погрешность замера неизвестна. Установить число рабочих постов по датированной панораме не удалось.", block);
+  const refs = element("div", null, block);
+  refs.className = "links";
+  for (const source of check.links) link(refs, ...source);
+  if (wash) link(refs, scope === "whole" ? "Общее здание в OSM" : "Контур мойки в OSM", wash.url);
+  link(refs, "Контур жилья в OSM", nearest.url);
+  link(refs, "НСПД", nspd);
+}
+
 function findings(site, parent) {
   const heading = element("h3", "Что по нормам", parent);
   heading.id = "other-rules";
@@ -240,7 +275,8 @@ function findings(site, parent) {
 
   const water = site.zones["468"];
   if (water.hits.length) {
-    const fact = site.geometry.wash ? "Контур мойки пересекает водоохранную зону." :
+    const fact = site.geometry.scope === "whole" ? "Общий контур здания пересекает водоохранную зону." :
+      site.geometry.wash ? "Контур мойки пересекает водоохранную зону." :
       "Точка мойки попадает в водоохранную зону по слою РГИС.";
     finding("Возможное несоблюдение водоохранного запрета",
       fact + " Мойка транспорта в зоне запрещена. Для вывода нужны точные границы и подтверждение работы бокса.",
@@ -303,16 +339,17 @@ function choose(site) {
           dashArray: f.properties.hit ? null : "4 5", fillOpacity: f.properties.hit ? .24 : .08})}).addTo(drawing);
     }
   }
-  if (geo.wash) L.polygon(geo.wash.ring, {color: "#006d70", fillOpacity: .42}).addTo(drawing);
+  if (geo.wash) L.polygon(ringsOf(geo.wash), {color: "#006d70",
+    dashArray: geo.scope === "whole" ? "6 5" : null, fillOpacity: .42}).addTo(drawing);
   if (house) {
-    L.polygon(house.ring, {color: "#8b5619", fillColor: "#f4d285", fillOpacity: .38}).addTo(drawing);
-    L.polyline(house.line, {color: "#2c5a9e", dashArray: geo.wash ? null : "6 5"}).addTo(drawing);
+    L.polygon(ringsOf(house), {color: "#8b5619", fillColor: "#f4d285", fillOpacity: .38}).addTo(drawing);
+    L.polyline(house.line, {color: "#2c5a9e", dashArray: geo.wash && geo.scope !== "whole" ? null : "6 5"}).addTo(drawing);
   }
   pendingBounds = {bounds: L.latLngBounds([site.point, ...(house ? house.line : [])]).pad(.24), maxZoom: 18};
   workspace.classList.add("has-detail");
   setFullMap(false);
   detail.replaceChildren();
-  element("h2", site.town + " · " + site.address, detail);
+  element("h2", site.town + " · " + addressOf(site), detail);
   element("p", "Точка " + site.id + " · Проверено " + site.checked, detail).className = "meta";
   const quick = element("div", null, detail);
   quick.className = "quick-check";
@@ -320,6 +357,7 @@ function choose(site) {
   const gis = element("p", "2ГИС: " + site.gis.state + ". ", quick);
   link(gis, site.gis.url ? "Карточка" : "Поиск по адресу", site.gis.url || site.gis.search);
   if (site.postCheck) postAssessment(site, detail);
+  if (site.fieldCheck) fieldAssessment(site, detail);
   findings(site, detail);
   const more = element("details", null, detail);
   element("summary", "Данные и источники", more);
@@ -330,9 +368,9 @@ function choose(site) {
   row(set, "2ГИС", [site.gis.match, site.gis.state, site.gis.hours, site.gis.address].filter(Boolean).join(" · "));
   row(set, "Геометрия мойки", geo.method);
   if (house) {
-    const location = house.address || "Контур OSM без адресной привязки";
+    const location = house.address || house.name || "Контур OSM без адресной привязки";
     row(set, "Ближайшее маркированное жильё", location + " · ≈ " + Math.round(house.metres) +
-      " м (" + (geo.wash ? "контур–контур" : "точка–контур") + ")");
+      " м (" + (measureFrom[geo.scope] || (geo.wash ? "контур–контур" : "точка–контур")) + ")");
   }
   const gap = geo.discrepancy == null ? "" : " Точки сети и 2ГИС расходятся на " + geo.discrepancy + " м.";
   const other = geo.nearerUnclassified ? " Ближе есть здания с неопределённым назначением (" +
@@ -351,7 +389,7 @@ function choose(site) {
   link(sources, "Карта сети", site.source);
   if (site.sitePage.addressMatched) link(sources, "Страница объекта", site.sitePage.url);
   link(sources, site.gis.url ? "Карточка 2ГИС" : "Поиск 2ГИС", site.gis.url || site.gis.search);
-  if (geo.wash) link(sources, "Здание мойки OSM", geo.wash.url);
+  if (geo.wash) link(sources, geo.scope === "whole" ? "Общее здание OSM" : "Здание мойки OSM", geo.wash.url);
   if (house) link(sources, "Жилое здание OSM", house.url);
   link(sources, "НСПД", "https://nspd.gov.ru/map");
   element("h3", "Зоны и ограничения", more);
@@ -384,7 +422,7 @@ function render() {
   const setting = filters[filter.value];
   explainFilter(setting);
   visible = sites.filter(site => {
-    const text = [site.address, site.town, site.city, site.id].join(" ").toLowerCase().replaceAll("ё", "е");
+    const text = [addressOf(site), site.address, site.town, site.city, site.id].join(" ").toLowerCase().replaceAll("ё", "е");
     return text.includes(query) && (!city.value || site.city === city.value) && setting.match(site);
   });
   if (setting.sortByDistance) {
@@ -396,20 +434,21 @@ function render() {
     button.type = "button";
     button.dataset.id = site.id;
     button.setAttribute("aria-current", String(active === site.id));
-    element("span", site.address, button).className = "addr";
+    element("span", addressOf(site), button).className = "addr";
     const house = site.geometry.nearest;
     let fact = hasZone(site) ? " · Есть попадание в зону" : "";
     if (setting.sortByDistance) {
       const bays = site.posts == null ? "" : " · боксов по сайту: " + site.posts;
       const basis = site.postCheck ? " · " + postLabels[site.postCheck.criterion] : "";
-      fact = " · ≈ " + numberInRussian.format(house.metres) + " м до жилья" + bays + basis;
+      const from = site.geometry.scope === "whole" ? " (от общего здания)" : "";
+      fact = " · ≈ " + numberInRussian.format(house.metres) + " м до жилья" + from + bays + basis;
     } else if (filter.value === "closure") {
       fact = " · " + site.gis.state;
     }
     element("span", site.town + " · " + site.id + fact, button).className = "meta";
     button.addEventListener("click", () => choose(site));
     const appearance = hasZone(site) ? "site-marker rgis" : !site.inTable ? "site-marker archive" : "site-marker";
-    const label = site.town + " · " + site.address;
+    const label = site.town + " · " + addressOf(site);
     const icon = L.divIcon({className: appearance, iconSize: [24, 24], iconAnchor: [12, 12]});
     L.marker(site.point, {icon, title: label, autoPanOnFocus: false})
       .bindTooltip(element("span", label)).on("click", () => choose(site)).addTo(marks);

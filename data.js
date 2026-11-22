@@ -2793,6 +2793,23 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "Страница сети указывает один бокс, 2ГИС отмечает временное закрытие. Число постов после возобновления работы требует сверки."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 69.6,
+      "facade": "На фото сети виден один въезд. Сеть заявляет один бокс, 2ГИС отмечает временное закрытие.",
+      "cadastre": "Актуальный номер и границы мойки в ЕГРН не подтверждены. Для замера использованы адрес и геометрия OSM.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/rublevka91"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild3733-3462-4334-a239-373635613639/Mask_group-3.jpg"
+        ]
+      ],
+      "pointMetres": 69.7
+    },
     "sitePage": {
       "url": "https://portalwash.ru/rublevka91",
       "addressMatched": true
@@ -2804,13 +2821,46 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
-      "wash": null,
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
+      "wash": {
+        "id": 29103448,
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/29103448",
+        "address": "",
+        "name": "Портал",
+        "kind": "industrial",
+        "ring": [
+          [
+            55.741059,
+            37.4288934
+          ],
+          [
+            55.7410083,
+            37.4290022
+          ],
+          [
+            55.7411032,
+            37.4291415
+          ],
+          [
+            55.7411538,
+            37.4290326
+          ],
+          [
+            55.741059,
+            37.4288934
+          ]
+        ],
+        "holes": []
+      },
       "nearest": {
         "id": 29103442,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/29103442",
         "address": "Рублёвское шоссе, 91 к4",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             55.7407454,
@@ -2873,12 +2923,12 @@ window.portalSites = [
             37.4277482
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/29103442",
-        "metres": 69.6,
+        "holes": [],
+        "metres": 61.7,
         "line": [
           [
-            55.74107457,
-            37.429034
+            55.741059,
+            37.4288934
           ],
           [
             55.7406965,
@@ -2887,7 +2937,7 @@ window.portalSites = [
         ]
       },
       "discrepancy": 14.0,
-      "nearerUnclassified": 0
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -3175,6 +3225,23 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "Адресная страница описывает въезд в бокс без общего числа. На карте указан один робот. Сколько постов оборудовано и работает, неизвестно."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 83.2,
+      "facade": "На фото адресной страницы виден как минимум один моечный бокс. Сеть показывает одного робота. Снимок не охватывает весь объект.",
+      "cadastre": "Строение 2 совпадает с адресом мойки. Из двух контуров OSM с этим номером выбран тот, который подписан как автомойка «Портал». Границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://intelwash.ru/yasenevo"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild3530-3537-4430-b632-313966346362/7.png"
+        ]
+      ],
+      "pointMetres": 83.4
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%8F%D1%81%D0%B5%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2012%D0%90%2C%20%D1%81%D1%82%D1%80.%202",
@@ -3183,13 +3250,46 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
-      "wash": null,
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
+      "wash": {
+        "id": 53733459,
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/53733459",
+        "address": "Новоясеневский проспект, 12А с2",
+        "name": "Портал",
+        "kind": "yes",
+        "ring": [
+          [
+            55.6101884,
+            37.5186106
+          ],
+          [
+            55.6102347,
+            37.5187199
+          ],
+          [
+            55.6101347,
+            37.5188527
+          ],
+          [
+            55.6100884,
+            37.5187433
+          ],
+          [
+            55.6101884,
+            37.5186106
+          ]
+        ],
+        "holes": []
+      },
       "nearest": {
         "id": 40523015,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/40523015",
         "address": "Новоясеневский проспект, 12 к1",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             55.609181,
@@ -3356,12 +3456,12 @@ window.portalSites = [
             37.5150958
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/40523015",
-        "metres": 83.2,
+        "holes": [],
+        "metres": 75.1,
         "line": [
           [
-            55.610178,
-            37.518749
+            55.6100884,
+            37.5187433
           ],
           [
             55.6095561,
@@ -3370,7 +3470,7 @@ window.portalSites = [
         ]
       },
       "discrepancy": 11.7,
-      "nearerUnclassified": 1
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -3434,8 +3534,8 @@ window.portalSites = [
     "robots": 1,
     "posts": 1,
     "point": [
-      55.669011,
-      37.741396
+      55.66933135,
+      37.741074
     ],
     "source": "https://portalwash.ru/adress",
     "checked": "2026-11-22",
@@ -3452,12 +3552,38 @@ window.portalSites = [
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
     "postCheck": {
-      "checked": "2026-11-22",
+      "checked": "22.11.2026",
       "bays": 1,
       "page": "https://portalwash.ru/lublino",
       "secondary": "https://2gis.ru/moscow/firm/70000001049487165",
-      "criterion": "unknown",
-      "note": "Страница объекта и 2ГИС указывают строение 2. Карта сети привязана к строению 1. Нужно сверить контур и число постов именно на проверяемом адресе."
+      "criterion": "50",
+      "note": ""
+    },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 93.7,
+      "facade": "Сеть указывает один бокс. На фасадном фото виден один въезд, в отзывах по строению 2 также указан один бокс. Ориентир 50 м предварительный, состав наружных работ требует проверки.",
+      "cadastre": "Страница сети в адресном блоке, 2ГИС и Яндекс указывают строение 2. Заголовок страницы и исходная метка сети привязаны к строению 1. Точка перенесена на отдельное строение 2 по OSM. Границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/lublino"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild3232-6366-4636-b335-306234613464/Group_82.jpg"
+        ],
+        [
+          "Отзывы на Яндекс Картах",
+          "https://yandex.com/maps/org/portal/207307029962/reviews/"
+        ]
+      ],
+      "previousPoint": [
+        55.669011,
+        37.741396
+      ],
+      "displayAddress": "Люблинская улица, 135/1с2",
+      "pointMetres": 93.9
     },
     "sitePage": {},
     "gis": {
@@ -3467,13 +3593,54 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
-      "wash": null,
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
+      "wash": {
+        "id": 51709779,
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/51709779",
+        "address": "Люблинская улица, 135/1 с2",
+        "name": "Портал",
+        "kind": "yes",
+        "ring": [
+          [
+            55.6693501,
+            37.7409638
+          ],
+          [
+            55.6693517,
+            37.7410165
+          ],
+          [
+            55.6693787,
+            37.7410139
+          ],
+          [
+            55.6693837,
+            37.7411774
+          ],
+          [
+            55.6693126,
+            37.7411842
+          ],
+          [
+            55.669306,
+            37.740968
+          ],
+          [
+            55.6693501,
+            37.7409638
+          ]
+        ],
+        "holes": []
+      },
       "nearest": {
         "id": 41642853,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/41642853",
         "address": "проезд Кирова, 2",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             55.6703674,
@@ -3508,12 +3675,12 @@ window.portalSites = [
             37.7420292
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/41642853",
-        "metres": 93.7,
+        "holes": [],
+        "metres": 71.9,
         "line": [
           [
-            55.669011,
-            37.741396
+            55.6693837,
+            37.7411774
           ],
           [
             55.6697486,
@@ -3521,8 +3688,8 @@ window.portalSites = [
           ]
         ]
       },
-      "discrepancy": 38.1,
-      "nearerUnclassified": 6
+      "discrepancy": null,
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -3745,6 +3912,23 @@ window.portalSites = [
       "secondary": "https://2gis.ru/moscow/firm/70000001052355311",
       "criterion": "50"
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 42.0,
+      "facade": "На фото сети виден один моечный въезд. Независимый контур этой части комплекса АЗС не выделен.",
+      "cadastre": "Карта помещает мойку внутри комплекса АЗС. Отдельного контура мойки в открытых данных нет, использована точка сети. Границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/lob92"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild3430-6532-4031-b230-663463383864/4.png"
+        ]
+      ],
+      "pointMetres": 42.1
+    },
     "sitePage": {
       "url": "https://portalwash.ru/lob92",
       "addressMatched": true
@@ -3756,13 +3940,16 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
+      "method": "От адресной точки до жилого контура OSM",
+      "scope": "point",
       "wash": null,
       "nearest": {
         "id": 41667073,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/41667073",
         "address": "улица Коштоянца, 12",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             55.6773115,
@@ -3837,8 +4024,8 @@ window.portalSites = [
             37.4852234
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/41667073",
-        "metres": 42.0,
+        "holes": [],
+        "metres": 42.1,
         "line": [
           [
             55.677539,
@@ -3851,7 +4038,7 @@ window.portalSites = [
         ]
       },
       "discrepancy": 5.0,
-      "nearerUnclassified": 0
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -4808,6 +4995,19 @@ window.portalSites = [
       "secondary": "https://2gis.ru/krasnoyarsk/firm/70000001068938218",
       "criterion": "50"
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 9.1,
+      "facade": "Сеть заявляет один бокс. Снимок, пригодный для независимого подсчёта, не найден.",
+      "cadastre": "Актуальный номер и границы мойки в ЕГРН не подтверждены. Для замера использованы адрес и геометрия OSM.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/krasnoyarsk/rabochiy"
+        ]
+      ],
+      "pointMetres": 14.9
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/krasnoyarsk/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%B8%D0%BC.%20%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D1%8B%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%2C%20%D0%B4.%2026%D0%93",
@@ -4816,12 +5016,15 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Контур здания OSM, согласуется с адресом или точками сети и 2ГИС",
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
       "wash": {
         "id": 237694483,
-        "kind": "yes",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/237694483",
         "address": "проспект имени газеты Красноярский Рабочий, 26Г",
-        "name": "",
+        "name": null,
+        "kind": "yes",
         "ring": [
           [
             56.0221648,
@@ -4844,13 +5047,15 @@ window.portalSites = [
             93.0091243
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/237694483"
+        "holes": []
       },
       "nearest": {
         "id": 202314701,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/202314701",
         "address": "проспект имени газеты Красноярский Рабочий, 26",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             56.0219457,
@@ -4897,7 +5102,7 @@ window.portalSites = [
             93.0091194
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/202314701",
+        "holes": [],
         "metres": 9.1,
         "line": [
           [
@@ -4905,13 +5110,13 @@ window.portalSites = [
             93.0092464
           ],
           [
-            56.02195609,
-            93.00911165
+            56.02195607,
+            93.00911166
           ]
         ]
       },
       "discrepancy": 9.6,
-      "nearerUnclassified": 1
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -6126,6 +6331,23 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "Указаны четыре бокса и мойка ковриков после выезда. Нужны план постов и сведения об обслуживании автомобилей на прилегающей территории."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 47.7,
+      "facade": "На фото видны пронумерованные проёмы. Сеть указывает четыре бокса. Сохраняется вопрос о мойке ковриков и других работах снаружи.",
+      "cadastre": "Сверен общий контур здания по OSM. Внешний контур самих боксов и границы ЕГРН не подтверждены. Для сравнения замер от метки до того же дома даёт 52,7 м.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/prishvina"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild6264-3037-4334-b431-383261666339/Mask_group-2.jpg"
+        ]
+      ],
+      "pointMetres": 52.7
+    },
     "sitePage": {
       "url": "https://portalwash.ru/prishvina",
       "addressMatched": true
@@ -6137,12 +6359,15 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Контур здания OSM, согласуется с адресом или точками сети и 2ГИС",
+      "method": "От общего контура здания до жилого контура OSM",
+      "scope": "whole",
       "wash": {
         "id": 28813159,
-        "kind": "store",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/28813159",
         "address": "улица Пришвина, 2А",
         "name": "АВ-ТО",
+        "kind": "store",
         "ring": [
           [
             55.8894145,
@@ -6165,13 +6390,15 @@ window.portalSites = [
             37.5884026
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/28813159"
+        "holes": []
       },
       "nearest": {
         "id": 43081722,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/43081722",
         "address": "Алтуфьевское шоссе, 74",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             55.8907332,
@@ -6246,8 +6473,8 @@ window.portalSites = [
             37.5881926
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/43081722",
-        "metres": 47.7,
+        "holes": [],
+        "metres": 47.8,
         "line": [
           [
             55.8895138,
@@ -6255,12 +6482,12 @@ window.portalSites = [
           ],
           [
             55.8899432,
-            37.58945756
+            37.58945755
           ]
         ]
       },
       "discrepancy": 21.3,
-      "nearerUnclassified": 0
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -6349,6 +6576,23 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "Указаны три бокса, мойка ковриков и пылесос после выезда. Нужны план постов и сведения об обслуживании автомобилей снаружи."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 67.6,
+      "facade": "На фото виден один брендированный въезд. Сеть указывает три бокса. Полный ряд по снимку не виден, состав работ снаружи требует проверки.",
+      "cadastre": "Актуальный номер и границы мойки в ЕГРН не подтверждены. Для замера использованы адрес и геометрия OSM.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/butovo"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild6236-6534-4365-b934-393663363961/Group_51.jpg"
+        ]
+      ],
+      "pointMetres": 75.7
+    },
     "sitePage": {
       "url": "https://portalwash.ru/news",
       "addressMatched": true
@@ -6360,12 +6604,15 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Контур здания OSM, согласуется с адресом или точками сети и 2ГИС",
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
       "wash": {
         "id": 28887149,
-        "kind": "yes",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/28887149",
         "address": "Куликовская улица",
-        "name": "",
+        "name": null,
+        "kind": "yes",
         "ring": [
           [
             55.577305,
@@ -6404,13 +6651,15 @@ window.portalSites = [
             37.5690193
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/28887149"
+        "holes": []
       },
       "nearest": {
         "id": 42412956,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/42412956",
         "address": "Ратная улица, 16 к1",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             55.5758503,
@@ -6465,8 +6714,8 @@ window.portalSites = [
             37.5710158
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/42412956",
-        "metres": 67.6,
+        "holes": [],
+        "metres": 67.7,
         "line": [
           [
             55.5771027,
@@ -6479,7 +6728,7 @@ window.portalSites = [
         ]
       },
       "discrepancy": 4.8,
-      "nearerUnclassified": 0
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -6731,6 +6980,27 @@ window.portalSites = [
       "secondary": "https://2gis.ru/moscow/firm/70000001087533290",
       "criterion": "50"
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 7.5,
+      "facade": "На фасадном фото различимы как минимум два отдельных проёма. Сеть указывает три бокса. Снимок не подтверждает работу всех трёх.",
+      "cadastre": "В проекте межевания Москвы мойка по адресу 1А, стр. 2 сопоставлена с проектным участком № 89. Текущие границы ЕГРН и контур боксов не подтверждены. Замер от точки до жилой части «Авеню 77» выполнен по горизонтальной проекции OSM. Разница уровней не учтена.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/chertanovo"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild6161-3632-4237-a139-383165373463/Mask_group.jpg"
+        ],
+        [
+          "Проект межевания Москвы, участок № 89",
+          "https://www.mos.ru/upload/documents/files/455/3012112092018.pdf#page=34"
+        ]
+      ],
+      "pointMetres": 7.7
+    },
     "sitePage": {
       "url": "https://portalwash.ru/chertanovo",
       "addressMatched": true
@@ -6742,74 +7012,77 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
+      "method": "От адресной точки до жилого контура OSM",
+      "scope": "point",
       "wash": null,
       "nearest": {
-        "id": 192940376,
-        "kind": "apartments",
-        "address": "1 к2",
+        "id": 21722980,
+        "osmType": "relation",
+        "url": "https://www.openstreetmap.org/relation/21722980",
+        "address": "",
         "name": "Жилой комплекс \"Авеню 77\"",
+        "kind": "apartments",
         "ring": [
           [
-            55.6375826,
-            37.5999392
+            55.6371071,
+            37.6006104
           ],
           [
-            55.6373519,
-            37.6002754
+            55.6373481,
+            37.6002669
           ],
           [
-            55.6371039,
-            37.600631
+            55.6375812,
+            37.5999345
           ],
           [
-            55.6372281,
-            37.6009008
-          ],
-          [
-            55.6373153,
-            37.6007748
-          ],
-          [
-            55.637271,
-            37.6006784
-          ],
-          [
-            55.6373214,
-            37.6006055
-          ],
-          [
-            55.6373659,
-            37.600702
+            55.6377073,
+            37.600212
           ],
           [
             55.6375343,
-            37.6004587
+            37.6004586
           ],
           [
-            55.6377069,
-            37.6002092
+            55.6373648,
+            37.6007003
           ],
           [
-            55.6375826,
-            37.5999392
+            55.6373218,
+            37.6006055
+          ],
+          [
+            55.637271,
+            37.6006779
+          ],
+          [
+            55.6373154,
+            37.6007755
+          ],
+          [
+            55.6372345,
+            37.6008908
+          ],
+          [
+            55.6371071,
+            37.6006104
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/192940376",
-        "metres": 7.5,
+        "holes": [],
+        "metres": 7.7,
         "line": [
           [
             55.63744,
             37.60075
           ],
           [
-            55.63739705,
-            37.600657
+            55.63739662,
+            37.60065492
           ]
         ]
       },
       "discrepancy": 18.3,
-      "nearerUnclassified": 0,
+      "nearerUnclassified": null,
       "waterContext": {
         "metres": 116.3,
         "url": "https://www.openstreetmap.org/way/303205028",
@@ -7959,8 +8232,8 @@ window.portalSites = [
     "robots": 2,
     "posts": 2,
     "point": [
-      55.639872,
-      37.842528
+      55.63974725,
+      37.843106
     ],
     "source": "https://portalwash.ru/adress",
     "checked": "2026-11-22",
@@ -7969,8 +8242,7 @@ window.portalSites = [
     "specificSzz": "Решение о СЗЗ именно этой мойки не идентифицировано",
     "priority": [
       "ЗСО водоснабжения",
-      "СЗЗ из открытого слоя",
-      "Жильё в пределах 100 м по картографической оценке"
+      "СЗЗ из открытого слоя"
     ],
     "docs": [
       "План боксов с числом постов, паспорт объекта и схема работ на прилегающей территории",
@@ -7985,6 +8257,43 @@ window.portalSites = [
       "secondary": "https://2gis.ru/dzerzhinskij/firm/70000001096431512",
       "criterion": "50"
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 49.5,
+      "facade": "Сеть указывает два бокса. Фасадный ракурс не позволяет независимо пересчитать оба.",
+      "cadastre": "Прежний замер вёл к строению 3А, стр. 2 на Угрешском проезде. Там подтверждён магазин, а в перечне Минмособлимущества указан объект 50:22:0050203:10791. Из замера до жилья этот контур исключён. Ближайший найденный подтверждённый МКД: ул. Шама, 1В. В слое участков РГИС под мойкой есть контур без открытого кадастрового номера.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/ugreshskaya"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild3132-6132-4636-a266-393535656630/Mask_group-1.jpg"
+        ],
+        [
+          "РГИС Подмосковья, земельные участки",
+          "https://rgis.mosreg.ru/v3/swagger/map/layer?SERVICE=GeoJSON&layer=403&bbox=37.8415280%2C55.6390720%2C37.8435280%2C55.6406720&zoom=17"
+        ],
+        [
+          "Областной перечень, строка 2470",
+          "https://mio.mosreg.ru/download/document/17330655"
+        ],
+        [
+          "Адрес магазина",
+          "https://rus.florist/contacts"
+        ],
+        [
+          "Реестр управления МКД, ул. Шама, 1В",
+          "https://old.admhimki.ru/media/eds/elements/ba8e7c85-c140-4c22-9471-b87a14cf1386.pdf"
+        ]
+      ],
+      "previousPoint": [
+        55.639872,
+        37.842528
+      ],
+      "pointMetres": 158.5
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D0%A3%D0%B3%D1%80%D0%B5%D1%88%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%205%D0%92",
@@ -7993,12 +8302,15 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Контур здания OSM, согласуется с адресом или точками сети и 2ГИС",
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
       "wash": {
         "id": 77435590,
-        "kind": "yes",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/77435590",
         "address": "Угрешская улица, 5В",
-        "name": "",
+        "name": null,
+        "kind": "yes",
         "ring": [
           [
             55.639825,
@@ -8021,58 +8333,68 @@ window.portalSites = [
             37.8430096
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/77435590"
+        "holes": []
       },
       "nearest": {
-        "id": 1227969010,
-        "kind": "house",
-        "address": "Угрешский проезд, 3А с2",
-        "name": "",
+        "id": 57998571,
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/57998571",
+        "address": "улица Шама, 1В",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
-            55.6402521,
-            37.8437349
+            55.6382715,
+            37.8427903
           ],
           [
-            55.6401858,
-            37.8436689
+            55.6383181,
+            37.8427942
           ],
           [
-            55.6406066,
-            37.8423412
+            55.6383368,
+            37.842087
           ],
           [
-            55.6407067,
-            37.8424408
+            55.6384583,
+            37.8420971
           ],
           [
-            55.6406025,
-            37.8427695
+            55.6384395,
+            37.8428046
           ],
           [
-            55.6405688,
-            37.8427359
+            55.6383913,
+            37.8428006
           ],
           [
-            55.6402521,
-            37.8437349
+            55.6383731,
+            37.8434863
+          ],
+          [
+            55.6382533,
+            37.8434763
+          ],
+          [
+            55.6382715,
+            37.8427903
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/1227969010",
-        "metres": 49.5,
+        "holes": [],
+        "metres": 138.3,
         "line": [
           [
-            55.6398178,
-            37.8432184
+            55.6396767,
+            37.8429936
           ],
           [
-            55.64020644,
-            37.84360378
+            55.6384395,
+            37.8428046
           ]
         ]
       },
-      "discrepancy": 33.4,
-      "nearerUnclassified": 4
+      "discrepancy": null,
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -8832,6 +9154,20 @@ window.portalSites = [
       "criterion": "50",
       "note": "В 2ГИС уточнён номер 71/1. Сеть указывает два бокса по той же локации."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 36.9,
+      "facade": "Сеть заявляет два бокса по адресу 71/1. Большинство фотографий галереи также показывается по другому адресу сети. Материал не подтверждает число действующих постов.",
+      "cadastre": "По странице сети и 2ГИС уточнён адрес мойки: 71/1. Ближайший контур частного дома размечен в OSM без адреса, его назначение по ЕГРН не подтверждено.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/krasnoyarsk/sudostroitelnaya"
+        ]
+      ],
+      "displayAddress": "ул. Судостроительная, 71/1",
+      "pointMetres": 60.0
+    },
     "sitePage": {
       "url": "https://portalwash.ru/krasnoyarsk/sudostroitelnaya",
       "addressMatched": true
@@ -8843,12 +9179,15 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Контур здания OSM, согласуется с адресом или точками сети и 2ГИС",
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
       "wash": {
         "id": 863826913,
-        "kind": "yes",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/863826913",
         "address": "Судостроительная улица, 71",
-        "name": "",
+        "name": null,
+        "kind": "yes",
         "ring": [
           [
             55.9836104,
@@ -8879,13 +9218,15 @@ window.portalSites = [
             92.841683
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/863826913"
+        "holes": []
       },
       "nearest": {
         "id": 206875887,
-        "kind": "house",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/206875887",
         "address": "",
-        "name": "",
+        "name": null,
+        "kind": "house",
         "ring": [
           [
             55.9842237,
@@ -8908,8 +9249,8 @@ window.portalSites = [
             92.8416743
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/206875887",
-        "metres": 36.9,
+        "holes": [],
+        "metres": 37.0,
         "line": [
           [
             55.9838933,
@@ -8922,7 +9263,7 @@ window.portalSites = [
         ]
       },
       "discrepancy": 7.5,
-      "nearerUnclassified": 2
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -10500,8 +10841,8 @@ window.portalSites = [
     "robots": 2,
     "posts": 2,
     "point": [
-      56.012712,
-      92.952392
+      56.01285635,
+      92.95229069
     ],
     "source": "https://portalwash.ru/adress",
     "checked": "2026-11-22",
@@ -10524,6 +10865,27 @@ window.portalSites = [
       "secondary": "https://2gis.ru/krasnoyarsk/firm/70000001115342748",
       "criterion": "50"
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 28.9,
+      "facade": "Фото показывает фасад мойки. Сеть указывает два бокса. Снимок не позволяет подтвердить работу обоих.",
+      "cadastre": "2ГИС и сеть указывают 8А. Исходная метка сети попадала в соседнее 8Б. Точка и замер привязаны к зданию 8А по OSM. Границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/krasnoyarsk/52kvartal"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild3831-3534-4532-b434-386437316335/7.png"
+        ]
+      ],
+      "previousPoint": [
+        56.012712,
+        92.952392
+      ],
+      "pointMetres": 29.0
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/krasnoyarsk/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%2052%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB%2C%208%D0%90",
@@ -10532,13 +10894,46 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
-      "wash": null,
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
+      "wash": {
+        "id": 175551613,
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/175551613",
+        "address": "8А",
+        "name": null,
+        "kind": "yes",
+        "ring": [
+          [
+            56.0128842,
+            92.952168
+          ],
+          [
+            56.0129256,
+            92.9523371
+          ],
+          [
+            56.0128285,
+            92.9524134
+          ],
+          [
+            56.0127882,
+            92.9522434
+          ],
+          [
+            56.0128842,
+            92.952168
+          ]
+        ],
+        "holes": []
+      },
       "nearest": {
         "id": 149508383,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/149508383",
         "address": "улица 52-й квартал, 8",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             56.0132026,
@@ -10561,21 +10956,21 @@ window.portalSites = [
             92.9525245
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/149508383",
-        "metres": 28.9,
+        "holes": [],
+        "metres": 22.7,
         "line": [
           [
-            56.012712,
-            92.952392
+            56.0128285,
+            92.9524134
           ],
           [
-            56.01281379,
-            92.95281965
+            56.0129082,
+            92.95274798
           ]
         ]
       },
-      "discrepancy": 12.7,
-      "nearerUnclassified": 1
+      "discrepancy": null,
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -11276,6 +11671,27 @@ window.portalSites = [
       "note": "Страница указывает три бокса, карта сети показывает два робота. В отзывах встречается два работающих бокса. Актуальное число действующих и оборудованных постов требует подтверждения.",
       "observation": "https://yandex.com/maps/org/portal/57120477878/reviews/"
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 90.6,
+      "facade": "На фото виден один въезд. Сеть указывает три бокса, значок карты показывает двух роботов. В отзывах упоминаются два работавших бокса.",
+      "cadastre": "Замер от общего здания до уточнённого контура дома 23А. Отдельный контур помещений мойки не найден. От метки до того же дома примерно 73,4 м. Границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/horoshevskaya"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild6638-3431-4230-b434-386533663932/7.png"
+        ],
+        [
+          "Отзывы о работе боксов",
+          "https://yandex.com/maps/org/portal/57120477878/reviews/"
+        ]
+      ],
+      "pointMetres": 73.4
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%203%E2%80%91%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2021%D0%BA1%D1%811",
@@ -11284,12 +11700,15 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Контур здания OSM, согласуется с адресом или точками сети и 2ГИС",
+      "method": "От общего контура здания до жилого контура OSM",
+      "scope": "whole",
       "wash": {
         "id": 95528247,
-        "kind": "yes",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/95528247",
         "address": "3-я Хорошёвская улица, 21 к1 с1",
-        "name": "",
+        "name": null,
+        "kind": "yes",
         "ring": [
           [
             55.7860836,
@@ -11344,58 +11763,72 @@ window.portalSites = [
             37.4994282
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/95528247"
+        "holes": []
       },
       "nearest": {
-        "id": 417389373,
+        "id": 15040200,
+        "osmType": "relation",
+        "url": "https://www.openstreetmap.org/relation/15040200",
+        "address": "3-я Хорошёвская улица, 23А",
+        "name": null,
         "kind": "apartments",
-        "address": "3-я Хорошёвская улица, 21 к1",
-        "name": "",
         "ring": [
           [
-            55.7854495,
-            37.4967836
+            55.7868956,
+            37.4983556
           ],
           [
-            55.7854613,
-            37.4971938
+            55.7868976,
+            37.4984247
           ],
           [
-            55.7854848,
-            37.4980143
+            55.7866816,
+            37.4985269
           ],
           [
-            55.7854966,
-            37.4984245
+            55.7864576,
+            37.4985472
           ],
           [
-            55.7853409,
-            37.4984386
+            55.7864533,
+            37.4983957
           ],
           [
-            55.7852939,
-            37.4967977
+            55.786446,
+            37.4981408
           ],
           [
-            55.7854495,
-            37.4967836
+            55.7866672,
+            37.4981208
+          ],
+          [
+            55.786872,
+            37.4980998
+          ],
+          [
+            55.7868883,
+            37.4981007
+          ],
+          [
+            55.7868956,
+            37.4983556
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/417389373",
-        "metres": 90.6,
+        "holes": [],
+        "metres": 56.4,
         "line": [
           [
-            55.7860836,
-            37.4994282
+            55.7862255,
+            37.4993471
           ],
           [
-            55.7854966,
-            37.4984245
+            55.7864576,
+            37.4985472
           ]
         ]
       },
       "discrepancy": 5.3,
-      "nearerUnclassified": 5
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -11623,6 +12056,23 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "Адресная страница обещает открытие и указывает два бокса. Сколько постов введено в работу, неизвестно."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 88.2,
+      "facade": "На странице анонсированы два бокса. Галерея содержит как минимум один повтор снимка с другой точки. Факт ввода обоих боксов не подтверждён.",
+      "cadastre": "Строение 2 выделено в OSM как отдельная автомойка. Ближайший выявленный МКД: Смольная, 7. Границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/smolnaya"
+        ],
+        [
+          "Карточка дома на Смольной, 7",
+          "https://domreestr.ru/moskva/moskva/bf2690/"
+        ]
+      ],
+      "pointMetres": 66.4
+    },
     "sitePage": {
       "url": "https://portalwash.ru/smolnaya",
       "addressMatched": true
@@ -11634,130 +12084,127 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
-      "wash": null,
-      "nearest": {
-        "id": 1092401755,
-        "kind": "apartments",
-        "address": "Смольная улица, 5",
-        "name": "",
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
+      "wash": {
+        "id": 299332369,
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/299332369",
+        "address": "Смольная улица, 4 с2",
+        "name": null,
+        "kind": "retail",
         "ring": [
           [
-            55.8452212,
-            37.4985897
+            55.8452736,
+            37.5004536
           ],
           [
-            55.8451724,
-            37.4983971
+            55.8453139,
+            37.5007046
           ],
           [
-            55.8452932,
-            37.4982999
+            55.8452735,
+            37.5007252
           ],
           [
-            55.8455349,
-            37.4981055
+            55.8452332,
+            37.5007457
           ],
           [
-            55.8456557,
-            37.4980083
+            55.8451929,
+            37.5004947
           ],
           [
-            55.8457045,
-            37.4982009
+            55.8452332,
+            37.5004742
           ],
           [
-            55.8454333,
-            37.4984191
-          ],
-          [
-            55.8452555,
-            37.4985621
-          ],
-          [
-            55.8452815,
-            37.4986651
-          ],
-          [
-            55.8452982,
-            37.4986516
-          ],
-          [
-            55.8453484,
-            37.4988495
-          ],
-          [
-            55.8453743,
-            37.4988287
-          ],
-          [
-            55.8453936,
-            37.4989045
-          ],
-          [
-            55.8453651,
-            37.4989274
-          ],
-          [
-            55.8454144,
-            37.4991216
-          ],
-          [
-            55.8453567,
-            37.499168
-          ],
-          [
-            55.8453478,
-            37.4991328
-          ],
-          [
-            55.8452739,
-            37.4991923
-          ],
-          [
-            55.8452449,
-            37.4990781
-          ],
-          [
-            55.8452844,
-            37.4990463
-          ],
-          [
-            55.8452173,
-            37.498782
-          ],
-          [
-            55.8451866,
-            37.4988068
-          ],
-          [
-            55.8451538,
-            37.4986776
-          ],
-          [
-            55.8452283,
-            37.4986177
-          ],
-          [
-            55.8452212,
-            37.4985897
+            55.8452736,
+            37.5004536
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/1092401755",
-        "metres": 88.2,
-        "line": [
+        "holes": []
+      },
+      "nearest": {
+        "id": 8909388,
+        "osmType": "relation",
+        "url": "https://www.openstreetmap.org/relation/8909388",
+        "address": "Смольная улица, 7",
+        "name": null,
+        "kind": "apartments",
+        "ring": [
           [
-            55.845254,
-            37.500603
+            55.8458972,
+            37.4990507
           ],
           [
-            55.8452739,
-            37.4991923
+            55.8459517,
+            37.499259
+          ],
+          [
+            55.8459093,
+            37.4992942
+          ],
+          [
+            55.8459373,
+            37.4994015
+          ],
+          [
+            55.8455711,
+            37.4997052
+          ],
+          [
+            55.8455421,
+            37.4995942
+          ],
+          [
+            55.8455099,
+            37.4996209
+          ],
+          [
+            55.8454561,
+            37.4994148
+          ],
+          [
+            55.8455591,
+            37.4993294
+          ],
+          [
+            55.8455345,
+            37.4992299
+          ],
+          [
+            55.8456514,
+            37.4991346
+          ],
+          [
+            55.8457683,
+            37.4990393
+          ],
+          [
+            55.8457932,
+            37.499137
+          ],
+          [
+            55.8458972,
+            37.4990507
+          ]
+        ],
+        "holes": [],
+        "metres": 57.4,
+        "line": [
+          [
+            55.8452736,
+            37.5004536
+          ],
+          [
+            55.8455711,
+            37.4997052
           ]
         ]
       },
       "discrepancy": 8.2,
-      "nearerUnclassified": 1
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -12030,6 +12477,35 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "Указаны три бокса и мойка ковриков после выезда. Для выбора пункта СанПиН нужны фактическое число постов и схема наружных операций."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 60.0,
+      "facade": "Сеть сообщила об открытии и указывает три бокса. Фасадный ракурс не позволяет пересчитать все три. Нужна схема наружных операций с ковриками.",
+      "cadastre": "В слое земельных участков РГИС 50:21:0080105:16683 покрывает около 99,6% общего контура здания по OSM. Участок подтверждается и официальным перечнем. Боксы и их кадастровый контур не выделены. От метки до того же дома примерно 40,4 м.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/sapronovo"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild6262-3231-4432-b264-633039343362/1.png"
+        ],
+        [
+          "РГИС Подмосковья, земельные участки",
+          "https://rgis.mosreg.ru/v3/swagger/map/layer?SERVICE=GeoJSON&layer=403&bbox=37.7143570%2C55.5341300%2C37.7163570%2C55.5357300&zoom=17"
+        ],
+        [
+          "Сообщение сети об открытии",
+          "https://portalwash.ru/news111"
+        ],
+        [
+          "Областной перечень, строка 575",
+          "https://minzhil.mosreg.ru/download/document/14507473"
+        ]
+      ],
+      "pointMetres": 40.4
+    },
     "sitePage": {
       "url": "https://portalwash.ru/sapronovo",
       "addressMatched": true
@@ -12041,12 +12517,15 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Контур здания OSM, согласуется с адресом или точками сети и 2ГИС",
+      "method": "От общего контура здания до жилого контура OSM",
+      "scope": "whole",
       "wash": {
         "id": 1489867374,
-        "kind": "yes",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/1489867374",
         "address": "Калиновая улица, 1 с1",
-        "name": "",
+        "name": null,
+        "kind": "yes",
         "ring": [
           [
             55.535133,
@@ -12069,50 +12548,195 @@ window.portalSites = [
             37.7151287
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/1489867374"
+        "holes": []
       },
       "nearest": {
-        "id": 1372301764,
+        "id": 10931016,
+        "osmType": "relation",
+        "url": "https://www.openstreetmap.org/relation/10931016",
+        "address": "Калиновая улица, 1",
+        "name": null,
         "kind": "apartments",
-        "address": "улица Западный квартал, 7 к1",
-        "name": "",
         "ring": [
           [
-            55.534361,
-            37.7172822
+            55.5334605,
+            37.7161855
           ],
           [
-            55.5335125,
-            37.7170515
+            55.5334598,
+            37.7159835
           ],
           [
-            55.5335353,
-            37.7167899
+            55.5334583,
+            37.7155795
           ],
           [
-            55.5343838,
-            37.7170206
+            55.5334576,
+            37.7153776
           ],
           [
-            55.534361,
-            37.7172822
+            55.5334574,
+            37.7153299
+          ],
+          [
+            55.5334561,
+            37.7149931
+          ],
+          [
+            55.5336999,
+            37.7149903
+          ],
+          [
+            55.533807,
+            37.7149891
+          ],
+          [
+            55.5340082,
+            37.7149867
+          ],
+          [
+            55.5342107,
+            37.7149844
+          ],
+          [
+            55.5343226,
+            37.7149831
+          ],
+          [
+            55.5345661,
+            37.7149803
+          ],
+          [
+            55.5345669,
+            37.7151822
+          ],
+          [
+            55.5345684,
+            37.715586
+          ],
+          [
+            55.5345691,
+            37.7157879
+          ],
+          [
+            55.5345692,
+            37.7158223
+          ],
+          [
+            55.5345705,
+            37.7161727
+          ],
+          [
+            55.5343215,
+            37.7161755
+          ],
+          [
+            55.5342197,
+            37.7161767
+          ],
+          [
+            55.5340086,
+            37.7161791
+          ],
+          [
+            55.5338069,
+            37.7161815
+          ],
+          [
+            55.5336987,
+            37.7161827
+          ],
+          [
+            55.5334605,
+            37.7161855
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/1372301764",
-        "metres": 60.0,
+        "holes": [
+          [
+            [
+              55.5335822,
+              37.7152167
+            ],
+            [
+              55.5335825,
+              37.7152964
+            ],
+            [
+              55.5335826,
+              37.7153285
+            ],
+            [
+              55.5335828,
+              37.7153761
+            ],
+            [
+              55.5335849,
+              37.715959
+            ],
+            [
+              55.5336979,
+              37.7159576
+            ],
+            [
+              55.5340078,
+              37.7159541
+            ],
+            [
+              55.5343207,
+              37.7159505
+            ],
+            [
+              55.5344445,
+              37.715949
+            ],
+            [
+              55.5344442,
+              37.7158692
+            ],
+            [
+              55.5344441,
+              37.7158238
+            ],
+            [
+              55.5344439,
+              37.7157894
+            ],
+            [
+              55.5344418,
+              37.7152068
+            ],
+            [
+              55.5343235,
+              37.7152082
+            ],
+            [
+              55.5340091,
+              37.7152118
+            ],
+            [
+              55.5337007,
+              37.7152153
+            ],
+            [
+              55.5335822,
+              37.7152167
+            ]
+          ]
+        ],
+        "metres": 30.8,
         "line": [
           [
-            55.53485,
-            37.7165395
+            55.5348432,
+            37.7151331
           ],
           [
-            55.5343838,
-            37.7170206
+            55.53456672,
+            37.71513651
           ]
         ]
       },
       "discrepancy": 6.4,
-      "nearerUnclassified": 1
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -12159,7 +12783,7 @@ window.portalSites = [
       },
       "472": {
         "label": "СЗЗ из открытого слоя",
-        "state": "Пересечение контура",
+        "state": "Пересечение общего контура здания",
         "url": "https://rgis.mosreg.ru/v3/swagger/map/layer?SERVICE=GeoJSON&layer=472&bbox=37.7123570%2C55.5329300%2C37.7183570%2C55.5369300&zoom=16",
         "hits": [
           {
@@ -12793,6 +13417,23 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "Сеть объявляет скорое открытие и указывает два бокса. 2ГИС показывает временное закрытие. Действующие посты требуют подтверждения."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 50.0,
+      "facade": "На фото виден один въезд. Сеть заявляет два бокса, 2ГИС отмечает временное закрытие. Число введённых постов не подтверждено.",
+      "cadastre": "Сверены адресная карточка 2ГИС и выделенный контур автомойки OSM у 38 к1. Замер до соседнего жилого контура по OSM. Границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/verhniepolya"
+        ],
+        [
+          "Фото фасада или бокса, без даты",
+          "https://static.tildacdn.com/tild6633-3264-4430-b533-383035653230/Mask_group-1.jpg"
+        ]
+      ],
+      "pointMetres": 50.1
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB.%20%D0%92%D0%B5%D1%80%D1%85%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%D0%BB%D1%8F%20%D0%B2%D0%BB.38%20%D0%BA1",
@@ -12801,13 +13442,54 @@ window.portalSites = [
       "match": "Точное по бренду, адресу и положению"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
-      "wash": null,
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
+      "wash": {
+        "id": 457880402,
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/457880402",
+        "address": "улица Верхние Поля, вл38 к1",
+        "name": null,
+        "kind": "yes",
+        "ring": [
+          [
+            55.6670518,
+            37.77506
+          ],
+          [
+            55.666956,
+            37.7754993
+          ],
+          [
+            55.6668895,
+            37.7754538
+          ],
+          [
+            55.6669057,
+            37.7753795
+          ],
+          [
+            55.6668835,
+            37.7753643
+          ],
+          [
+            55.666963,
+            37.7749992
+          ],
+          [
+            55.6670518,
+            37.77506
+          ]
+        ],
+        "holes": []
+      },
       "nearest": {
         "id": 51632085,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/51632085",
         "address": "улица Верхние Поля, 38 к1",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             55.6664545,
@@ -13266,12 +13948,12 @@ window.portalSites = [
             37.7743596
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/51632085",
-        "metres": 50.0,
+        "holes": [],
+        "metres": 39.6,
         "line": [
           [
-            55.66698,
-            37.775173
+            55.666963,
+            37.7749992
           ],
           [
             55.6667769,
@@ -13280,7 +13962,7 @@ window.portalSites = [
         ]
       },
       "discrepancy": 14.2,
-      "nearerUnclassified": 0
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -13370,6 +14052,19 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "На странице будущей мойки указан один бокс, на карте значок двух роботов. 2ГИС показывает временное закрытие. Фактическая конфигурация неизвестна."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 66.4,
+      "facade": "У Бурнаковской и Ванеева совпадают все шесть файлов галереи. Сеть заявляет один бокс, значок карты показывает двух роботов. Для этого адреса фото не подтверждают количество.",
+      "cadastre": "Точка внутри общего здания паркинга. Отдельный контур мойки и границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/nnovgorod/burnakovskaya"
+        ]
+      ],
+      "pointMetres": 66.5
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/n_novgorod/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB.%20%D0%91%D1%83%D1%80%D0%BD%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2049",
@@ -13378,13 +14073,16 @@ window.portalSites = [
       "match": "Вероятное"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
+      "method": "От адресной точки до жилого контура OSM",
+      "scope": "point",
       "wash": null,
       "nearest": {
         "id": 203233083,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/203233083",
         "address": "Бурнаковская улица, 51",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             56.3403593,
@@ -13407,21 +14105,21 @@ window.portalSites = [
             43.9168167
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/203233083",
-        "metres": 66.4,
+        "holes": [],
+        "metres": 66.5,
         "line": [
           [
             56.340245,
             43.918104
           ],
           [
-            56.34044577,
-            43.9170906
+            56.34044591,
+            43.91709068
           ]
         ]
       },
       "discrepancy": null,
-      "nearerUnclassified": 2
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {
@@ -13511,6 +14209,19 @@ window.portalSites = [
       "criterion": "unknown",
       "note": "Сеть объявляет скорое открытие двух боксов. 2ГИС показывает временное закрытие. Число введённых в работу постов неизвестно."
     },
+    "fieldCheck": {
+      "date": "22.11.2026",
+      "previousMetres": 76.7,
+      "facade": "У Ванеева и Бурнаковской совпадают все шесть файлов галереи. Сеть анонсирует два бокса. Для этого адреса фото не подтверждают количество.",
+      "cadastre": "Строение 207А выделено отдельным контуром OSM. Границы ЕГРН не подтверждены.",
+      "links": [
+        [
+          "Адресная страница сети",
+          "https://portalwash.ru/nnovgorod/vaneeva"
+        ]
+      ],
+      "pointMetres": 76.9
+    },
     "sitePage": {
       "url": "https://portalwash.ru/nnovgorod/vaneeva",
       "addressMatched": true
@@ -13522,13 +14233,46 @@ window.portalSites = [
       "match": "Вероятное"
     },
     "geometry": {
-      "method": "Точка официальной карты сети",
-      "wash": null,
+      "method": "Между контуром здания мойки и жилым контуром OSM",
+      "scope": "footprint",
+      "wash": {
+        "id": 161202015,
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/161202015",
+        "address": "улица Ванеева, 207А",
+        "name": null,
+        "kind": "yes",
+        "ring": [
+          [
+            56.2910807,
+            44.0356651
+          ],
+          [
+            56.2910818,
+            44.03576
+          ],
+          [
+            56.2908599,
+            44.0357686
+          ],
+          [
+            56.2908588,
+            44.0356738
+          ],
+          [
+            56.2910807,
+            44.0356651
+          ]
+        ],
+        "holes": []
+      },
       "nearest": {
         "id": 53843401,
-        "kind": "apartments",
+        "osmType": "way",
+        "url": "https://www.openstreetmap.org/way/53843401",
         "address": "улица Ванеева, 108",
-        "name": "",
+        "name": null,
+        "kind": "apartments",
         "ring": [
           [
             56.290533,
@@ -13583,21 +14327,21 @@ window.portalSites = [
             44.0375743
           ]
         ],
-        "url": "https://www.openstreetmap.org/way/53843401",
-        "metres": 76.7,
+        "holes": [],
+        "metres": 72.6,
         "line": [
           [
-            56.290959,
-            44.035766
+            56.2910818,
+            44.03576
           ],
           [
-            56.29119496,
-            44.03693352
+            56.29130465,
+            44.03686179
           ]
         ]
       },
       "discrepancy": null,
-      "nearerUnclassified": 4
+      "nearerUnclassified": null
     },
     "zones": {
       "468": {

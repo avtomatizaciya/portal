@@ -98,7 +98,8 @@
         "site": 1,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/516356347",
-        "address": "улица 9 Мая, 21 к3"
+        "address": "улица 9 Мая, 21 к3",
+        "scope": null
       }
     },
     {
@@ -119,7 +120,8 @@
       "properties": {
         "site": 1,
         "kind": "distance",
-        "metres": 59.8
+        "metres": 59.8,
+        "scope": null
       }
     },
     {
@@ -171,7 +173,8 @@
         "site": 2,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/156911909",
-        "address": "Холмогорская улица, 2 к3"
+        "address": "Холмогорская улица, 2 к3",
+        "scope": null
       }
     },
     {
@@ -192,7 +195,8 @@
       "properties": {
         "site": 2,
         "kind": "distance",
-        "metres": 154.7
+        "metres": 154.7,
+        "scope": null
       }
     },
     {
@@ -260,7 +264,8 @@
         "site": 3,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/86386142",
-        "address": "1-я Рыбинская улица, 3А"
+        "address": "1-я Рыбинская улица, 3А",
+        "scope": null
       }
     },
     {
@@ -344,7 +349,8 @@
         "site": 3,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/1265069662",
-        "address": "2-я Рыбинская улица, 13"
+        "address": "2-я Рыбинская улица, 13",
+        "scope": null
       }
     },
     {
@@ -365,7 +371,8 @@
       "properties": {
         "site": 3,
         "kind": "distance",
-        "metres": 87.4
+        "metres": 87.4,
+        "scope": null
       }
     },
     {
@@ -445,7 +452,8 @@
         "site": 4,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/259789252",
-        "address": "​Профсоюзная улица, 67А с2"
+        "address": "​Профсоюзная улица, 67А с2",
+        "scope": null
       }
     },
     {
@@ -501,7 +509,8 @@
         "site": 4,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29265370",
-        "address": "Профсоюзная улица, 69"
+        "address": "Профсоюзная улица, 69",
+        "scope": null
       }
     },
     {
@@ -522,7 +531,8 @@
       "properties": {
         "site": 4,
         "kind": "distance",
-        "metres": 165.4
+        "metres": 165.4,
+        "scope": null
       }
     },
     {
@@ -610,7 +620,8 @@
         "site": 5,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29266313",
-        "address": "проспект Вернадского, 111"
+        "address": "проспект Вернадского, 111",
+        "scope": null
       }
     },
     {
@@ -631,7 +642,8 @@
       "properties": {
         "site": 5,
         "kind": "distance",
-        "metres": 157.2
+        "metres": 157.2,
+        "scope": null
       }
     },
     {
@@ -683,7 +695,8 @@
         "site": 6,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/30425680",
-        "address": "Ракетный бульвар, 1"
+        "address": "Ракетный бульвар, 1",
+        "scope": null
       }
     },
     {
@@ -704,7 +717,8 @@
       "properties": {
         "site": 6,
         "kind": "distance",
-        "metres": 132.3
+        "metres": 132.3,
+        "scope": null
       }
     },
     {
@@ -836,7 +850,8 @@
         "site": 7,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/543762079",
-        "address": "Шереметьевская улица, 26"
+        "address": "Шереметьевская улица, 26",
+        "scope": null
       }
     },
     {
@@ -857,7 +872,8 @@
       "properties": {
         "site": 7,
         "kind": "distance",
-        "metres": 111.0
+        "metres": 111.0,
+        "scope": null
       }
     },
     {
@@ -1257,7 +1273,8 @@
         "site": 8,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/23242391",
-        "address": "Пятницкое шоссе, 31"
+        "address": "Пятницкое шоссе, 31",
+        "scope": null
       }
     },
     {
@@ -1278,7 +1295,8 @@
       "properties": {
         "site": 8,
         "kind": "distance",
-        "metres": 108.7
+        "metres": 108.7,
+        "scope": null
       }
     },
     {
@@ -1378,7 +1396,8 @@
         "site": 9,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/28575687",
-        "address": "улица 800-летия Москвы, 12"
+        "address": "улица 800-летия Москвы, 12",
+        "scope": null
       }
     },
     {
@@ -1399,7 +1418,8 @@
       "properties": {
         "site": 9,
         "kind": "distance",
-        "metres": 134.9
+        "metres": 134.9,
+        "scope": null
       }
     },
     {
@@ -1459,7 +1479,8 @@
         "site": 10,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/207147137",
-        "address": "Рублёвское шоссе, 4 с1"
+        "address": "Рублёвское шоссе, 4 с1",
+        "scope": null
       }
     },
     {
@@ -1559,7 +1580,8 @@
         "site": 10,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/28305709",
-        "address": "Малая Филёвская улица, 62"
+        "address": "Малая Филёвская улица, 62",
+        "scope": null
       }
     },
     {
@@ -1580,7 +1602,8 @@
       "properties": {
         "site": 10,
         "kind": "distance",
-        "metres": 103.5
+        "metres": 103.5,
+        "scope": null
       }
     },
     {
@@ -1640,7 +1663,8 @@
         "site": 11,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/286876375",
-        "address": ""
+        "address": "",
+        "scope": null
       }
     },
     {
@@ -1772,7 +1796,8 @@
         "site": 11,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29019225",
-        "address": "улица Мичуринский Проспект, Олимпийская Деревня, 7"
+        "address": "улица Мичуринский Проспект, Олимпийская Деревня, 7",
+        "scope": null
       }
     },
     {
@@ -1793,7 +1818,8 @@
       "properties": {
         "site": 11,
         "kind": "distance",
-        "metres": 186.3
+        "metres": 186.3,
+        "scope": null
       }
     },
     {
@@ -1845,7 +1871,8 @@
         "site": 12,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/24600630",
-        "address": "Привольная улица, 64 с2"
+        "address": "Привольная улица, 64 с2",
+        "scope": null
       }
     },
     {
@@ -2037,7 +2064,8 @@
         "site": 12,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29550268",
-        "address": "Привольная улица, 65/32"
+        "address": "Привольная улица, 65/32",
+        "scope": null
       }
     },
     {
@@ -2058,7 +2086,8 @@
       "properties": {
         "site": 12,
         "kind": "distance",
-        "metres": 76.0
+        "metres": 76.0,
+        "scope": null
       }
     },
     {
@@ -2075,6 +2104,43 @@
         "kind": "wash",
         "address": "Рублёвское шоссе, 91Ас1",
         "status": "Открыта по карте сети"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.4288934,
+              55.741059
+            ],
+            [
+              37.4290022,
+              55.7410083
+            ],
+            [
+              37.4291415,
+              55.7411032
+            ],
+            [
+              37.4290326,
+              55.7411538
+            ],
+            [
+              37.4288934,
+              55.741059
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "site": 13,
+        "kind": "footprint",
+        "url": "https://www.openstreetmap.org/way/29103448",
+        "address": "",
+        "scope": "footprint"
       }
     },
     {
@@ -2150,7 +2216,8 @@
         "site": 13,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29103442",
-        "address": "Рублёвское шоссе, 91 к4"
+        "address": "Рублёвское шоссе, 91 к4",
+        "scope": null
       }
     },
     {
@@ -2159,8 +2226,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            37.429034,
-            55.74107457
+            37.4288934,
+            55.741059
           ],
           [
             37.4281494,
@@ -2171,7 +2238,8 @@
       "properties": {
         "site": 13,
         "kind": "distance",
-        "metres": 69.6
+        "metres": 61.7,
+        "scope": "footprint"
       }
     },
     {
@@ -2231,7 +2299,8 @@
         "site": 14,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/86969192",
-        "address": "улица Плещеева, 2 с2"
+        "address": "улица Плещеева, 2 с2",
+        "scope": null
       }
     },
     {
@@ -2295,7 +2364,8 @@
         "site": 14,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/27652765",
-        "address": "улица Плещеева, 6"
+        "address": "улица Плещеева, 6",
+        "scope": null
       }
     },
     {
@@ -2316,7 +2386,8 @@
       "properties": {
         "site": 14,
         "kind": "distance",
-        "metres": 208.5
+        "metres": 208.5,
+        "scope": null
       }
     },
     {
@@ -2333,6 +2404,43 @@
         "kind": "wash",
         "address": "Новоясеневский проспект, 12А, стр. 2",
         "status": "Открыта по карте сети"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.5186106,
+              55.6101884
+            ],
+            [
+              37.5187199,
+              55.6102347
+            ],
+            [
+              37.5188527,
+              55.6101347
+            ],
+            [
+              37.5187433,
+              55.6100884
+            ],
+            [
+              37.5186106,
+              55.6101884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "site": 15,
+        "kind": "footprint",
+        "url": "https://www.openstreetmap.org/way/53733459",
+        "address": "Новоясеневский проспект, 12А с2",
+        "scope": "footprint"
       }
     },
     {
@@ -2512,7 +2620,8 @@
         "site": 15,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/40523015",
-        "address": "Новоясеневский проспект, 12 к1"
+        "address": "Новоясеневский проспект, 12 к1",
+        "scope": null
       }
     },
     {
@@ -2521,8 +2630,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            37.518749,
-            55.610178
+            37.5187433,
+            55.6100884
           ],
           [
             37.5180118,
@@ -2533,7 +2642,8 @@
       "properties": {
         "site": 15,
         "kind": "distance",
-        "metres": 83.2
+        "metres": 75.1,
+        "scope": "footprint"
       }
     },
     {
@@ -2541,8 +2651,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.741396,
-          55.669011
+          37.741074,
+          55.66933135
         ]
       },
       "properties": {
@@ -2550,6 +2660,51 @@
         "kind": "wash",
         "address": "Люблинская улица, 135/1с1",
         "status": "Открыта по карте сети"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.7409638,
+              55.6693501
+            ],
+            [
+              37.7410165,
+              55.6693517
+            ],
+            [
+              37.7410139,
+              55.6693787
+            ],
+            [
+              37.7411774,
+              55.6693837
+            ],
+            [
+              37.7411842,
+              55.6693126
+            ],
+            [
+              37.740968,
+              55.669306
+            ],
+            [
+              37.7409638,
+              55.6693501
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "site": 16,
+        "kind": "footprint",
+        "url": "https://www.openstreetmap.org/way/51709779",
+        "address": "Люблинская улица, 135/1 с2",
+        "scope": "footprint"
       }
     },
     {
@@ -2597,7 +2752,8 @@
         "site": 16,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/41642853",
-        "address": "проезд Кирова, 2"
+        "address": "проезд Кирова, 2",
+        "scope": null
       }
     },
     {
@@ -2606,8 +2762,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            37.741396,
-            55.669011
+            37.7411774,
+            55.6693837
           ],
           [
             37.7421202,
@@ -2618,7 +2774,8 @@
       "properties": {
         "site": 16,
         "kind": "distance",
-        "metres": 93.7
+        "metres": 71.9,
+        "scope": "footprint"
       }
     },
     {
@@ -2670,7 +2827,8 @@
         "site": 17,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29008792",
-        "address": "улица Лобачевского, 106"
+        "address": "улица Лобачевского, 106",
+        "scope": null
       }
     },
     {
@@ -2691,7 +2849,8 @@
       "properties": {
         "site": 17,
         "kind": "distance",
-        "metres": 158.2
+        "metres": 158.2,
+        "scope": null
       }
     },
     {
@@ -2795,7 +2954,8 @@
         "site": 18,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/41667073",
-        "address": "улица Коштоянца, 12"
+        "address": "улица Коштоянца, 12",
+        "scope": null
       }
     },
     {
@@ -2816,7 +2976,8 @@
       "properties": {
         "site": 18,
         "kind": "distance",
-        "metres": 42.0
+        "metres": 42.1,
+        "scope": "point"
       }
     },
     {
@@ -2888,7 +3049,8 @@
         "site": 19,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/27427108",
-        "address": "улица Вострухина, 7"
+        "address": "улица Вострухина, 7",
+        "scope": null
       }
     },
     {
@@ -2909,7 +3071,8 @@
       "properties": {
         "site": 19,
         "kind": "distance",
-        "metres": 95.7
+        "metres": 95.7,
+        "scope": null
       }
     },
     {
@@ -2961,7 +3124,8 @@
         "site": 20,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/32685057",
-        "address": "Загородное шоссе, 2Б"
+        "address": "Загородное шоссе, 2Б",
+        "scope": null
       }
     },
     {
@@ -3013,7 +3177,8 @@
         "site": 20,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/32607170",
-        "address": "Духовской переулок, 10"
+        "address": "Духовской переулок, 10",
+        "scope": null
       }
     },
     {
@@ -3034,7 +3199,8 @@
       "properties": {
         "site": 20,
         "kind": "distance",
-        "metres": 586.9
+        "metres": 586.9,
+        "scope": null
       }
     },
     {
@@ -3130,7 +3296,8 @@
         "site": 21,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/42377743",
-        "address": "2-й Крестовский переулок, 4"
+        "address": "2-й Крестовский переулок, 4",
+        "scope": null
       }
     },
     {
@@ -3151,7 +3318,8 @@
       "properties": {
         "site": 21,
         "kind": "distance",
-        "metres": 426.7
+        "metres": 426.7,
+        "scope": null
       }
     },
     {
@@ -3255,7 +3423,8 @@
         "site": 22,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/51343663",
-        "address": "Пятницкое шоссе, 15"
+        "address": "Пятницкое шоссе, 15",
+        "scope": null
       }
     },
     {
@@ -3276,7 +3445,8 @@
       "properties": {
         "site": 22,
         "kind": "distance",
-        "metres": 161.7
+        "metres": 161.7,
+        "scope": null
       }
     },
     {
@@ -3356,7 +3526,8 @@
         "site": 23,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/27645045",
-        "address": "Каспийская улица, 18 к1"
+        "address": "Каспийская улица, 18 к1",
+        "scope": null
       }
     },
     {
@@ -3377,7 +3548,8 @@
       "properties": {
         "site": 23,
         "kind": "distance",
-        "metres": 87.1
+        "metres": 87.1,
+        "scope": null
       }
     },
     {
@@ -3429,7 +3601,8 @@
         "site": 24,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/237694483",
-        "address": "проспект имени газеты Красноярский Рабочий, 26Г"
+        "address": "проспект имени газеты Красноярский Рабочий, 26Г",
+        "scope": "footprint"
       }
     },
     {
@@ -3489,7 +3662,8 @@
         "site": 24,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/202314701",
-        "address": "проспект имени газеты Красноярский Рабочий, 26"
+        "address": "проспект имени газеты Красноярский Рабочий, 26",
+        "scope": null
       }
     },
     {
@@ -3502,15 +3676,16 @@
             56.0219876
           ],
           [
-            93.00911165,
-            56.02195609
+            93.00911166,
+            56.02195607
           ]
         ]
       },
       "properties": {
         "site": 24,
         "kind": "distance",
-        "metres": 9.1
+        "metres": 9.1,
+        "scope": "footprint"
       }
     },
     {
@@ -3562,7 +3737,8 @@
         "site": 25,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/488642099",
-        "address": "Рязанский проспект, 2А с2"
+        "address": "Рязанский проспект, 2А с2",
+        "scope": null
       }
     },
     {
@@ -3606,7 +3782,8 @@
         "site": 25,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/49522930",
-        "address": "Газгольдерная улица, 6А"
+        "address": "Газгольдерная улица, 6А",
+        "scope": null
       }
     },
     {
@@ -3627,7 +3804,8 @@
       "properties": {
         "site": 25,
         "kind": "distance",
-        "metres": 354.9
+        "metres": 354.9,
+        "scope": null
       }
     },
     {
@@ -3711,7 +3889,8 @@
         "site": 26,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/37808689",
-        "address": "улица Исаковского, 39"
+        "address": "улица Исаковского, 39",
+        "scope": null
       }
     },
     {
@@ -3732,7 +3911,8 @@
       "properties": {
         "site": 26,
         "kind": "distance",
-        "metres": 131.0
+        "metres": 131.0,
+        "scope": null
       }
     },
     {
@@ -3784,7 +3964,8 @@
         "site": 27,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/31653627",
-        "address": "Каширское шоссе, 13 к3"
+        "address": "Каширское шоссе, 13 к3",
+        "scope": null
       }
     },
     {
@@ -3805,7 +3986,8 @@
       "properties": {
         "site": 27,
         "kind": "distance",
-        "metres": 323.4
+        "metres": 323.4,
+        "scope": null
       }
     },
     {
@@ -3857,7 +4039,8 @@
         "site": 28,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/27199170",
-        "address": "Каширское шоссе, 88/26"
+        "address": "Каширское шоссе, 88/26",
+        "scope": null
       }
     },
     {
@@ -3878,7 +4061,8 @@
       "properties": {
         "site": 28,
         "kind": "distance",
-        "metres": 211.8
+        "metres": 211.8,
+        "scope": null
       }
     },
     {
@@ -3938,7 +4122,8 @@
         "site": 29,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/1281790479",
-        "address": ""
+        "address": "",
+        "scope": null
       }
     },
     {
@@ -3974,7 +4159,8 @@
         "site": 29,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/1223222529",
-        "address": "34Б"
+        "address": "34Б",
+        "scope": null
       }
     },
     {
@@ -3995,7 +4181,8 @@
       "properties": {
         "site": 29,
         "kind": "distance",
-        "metres": 333.8
+        "metres": 333.8,
+        "scope": null
       }
     },
     {
@@ -4079,7 +4266,8 @@
         "site": 30,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/136583472",
-        "address": "улица Академика Челомея, 9"
+        "address": "улица Академика Челомея, 9",
+        "scope": null
       }
     },
     {
@@ -4100,7 +4288,8 @@
       "properties": {
         "site": 30,
         "kind": "distance",
-        "metres": 327.5
+        "metres": 327.5,
+        "scope": null
       }
     },
     {
@@ -4160,7 +4349,8 @@
         "site": 31,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/174729705",
-        "address": "Правобережная улица, 2Б с1"
+        "address": "Правобережная улица, 2Б с1",
+        "scope": null
       }
     },
     {
@@ -4196,7 +4386,8 @@
         "site": 31,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/36479795",
-        "address": "Кольцевая улица, 12"
+        "address": "Кольцевая улица, 12",
+        "scope": null
       }
     },
     {
@@ -4217,7 +4408,8 @@
       "properties": {
         "site": 31,
         "kind": "distance",
-        "metres": 349.5
+        "metres": 349.5,
+        "scope": null
       }
     },
     {
@@ -4269,7 +4461,8 @@
         "site": 32,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/28813159",
-        "address": "улица Пришвина, 2А"
+        "address": "улица Пришвина, 2А",
+        "scope": "whole"
       }
     },
     {
@@ -4357,7 +4550,8 @@
         "site": 32,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/43081722",
-        "address": "Алтуфьевское шоссе, 74"
+        "address": "Алтуфьевское шоссе, 74",
+        "scope": null
       }
     },
     {
@@ -4370,7 +4564,7 @@
             55.8895138
           ],
           [
-            37.58945756,
+            37.58945755,
             55.8899432
           ]
         ]
@@ -4378,7 +4572,8 @@
       "properties": {
         "site": 32,
         "kind": "distance",
-        "metres": 47.7
+        "metres": 47.8,
+        "scope": "whole"
       }
     },
     {
@@ -4446,7 +4641,8 @@
         "site": 33,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/28887149",
-        "address": "Куликовская улица"
+        "address": "Куликовская улица",
+        "scope": "footprint"
       }
     },
     {
@@ -4514,7 +4710,8 @@
         "site": 33,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/42412956",
-        "address": "Ратная улица, 16 к1"
+        "address": "Ратная улица, 16 к1",
+        "scope": null
       }
     },
     {
@@ -4535,7 +4732,8 @@
       "properties": {
         "site": 33,
         "kind": "distance",
-        "metres": 67.6
+        "metres": 67.7,
+        "scope": "footprint"
       }
     },
     {
@@ -4611,7 +4809,8 @@
         "site": 34,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/1414485090",
-        "address": "Большая Почтовая улица, 24"
+        "address": "Большая Почтовая улица, 24",
+        "scope": null
       }
     },
     {
@@ -4632,7 +4831,8 @@
       "properties": {
         "site": 34,
         "kind": "distance",
-        "metres": 109.9
+        "metres": 109.9,
+        "scope": null
       }
     },
     {
@@ -4658,48 +4858,48 @@
         "coordinates": [
           [
             [
-              37.5999392,
-              55.6375826
+              37.6006104,
+              55.6371071
             ],
             [
-              37.6002754,
-              55.6373519
+              37.6002669,
+              55.6373481
             ],
             [
-              37.600631,
-              55.6371039
+              37.5999345,
+              55.6375812
             ],
             [
-              37.6009008,
-              55.6372281
+              37.600212,
+              55.6377073
             ],
             [
-              37.6007748,
-              55.6373153
-            ],
-            [
-              37.6006784,
-              55.637271
-            ],
-            [
-              37.6006055,
-              55.6373214
-            ],
-            [
-              37.600702,
-              55.6373659
-            ],
-            [
-              37.6004587,
+              37.6004586,
               55.6375343
             ],
             [
-              37.6002092,
-              55.6377069
+              37.6007003,
+              55.6373648
             ],
             [
-              37.5999392,
-              55.6375826
+              37.6006055,
+              55.6373218
+            ],
+            [
+              37.6006779,
+              55.637271
+            ],
+            [
+              37.6007755,
+              55.6373154
+            ],
+            [
+              37.6008908,
+              55.6372345
+            ],
+            [
+              37.6006104,
+              55.6371071
             ]
           ]
         ]
@@ -4707,8 +4907,9 @@
       "properties": {
         "site": 35,
         "kind": "residential",
-        "url": "https://www.openstreetmap.org/way/192940376",
-        "address": "1 к2"
+        "url": "https://www.openstreetmap.org/relation/21722980",
+        "address": "",
+        "scope": null
       }
     },
     {
@@ -4721,15 +4922,16 @@
             55.63744
           ],
           [
-            37.600657,
-            55.63739705
+            37.60065492,
+            55.63739662
           ]
         ]
       },
       "properties": {
         "site": 35,
         "kind": "distance",
-        "metres": 7.5
+        "metres": 7.7,
+        "scope": "point"
       }
     },
     {
@@ -4821,7 +5023,8 @@
         "site": 36,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/27794358",
-        "address": "Минская улица, 1М"
+        "address": "Минская улица, 1М",
+        "scope": null
       }
     },
     {
@@ -5105,7 +5308,8 @@
         "site": 36,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/37446044",
-        "address": "Минская улица, 1А"
+        "address": "Минская улица, 1А",
+        "scope": null
       }
     },
     {
@@ -5126,7 +5330,8 @@
       "properties": {
         "site": 36,
         "kind": "distance",
-        "metres": 670.2
+        "metres": 670.2,
+        "scope": null
       }
     },
     {
@@ -5242,7 +5447,8 @@
         "site": 37,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/47511224",
-        "address": "улица Морской Пехоты, 8 к2"
+        "address": "улица Морской Пехоты, 8 к2",
+        "scope": null
       }
     },
     {
@@ -5263,7 +5469,8 @@
       "properties": {
         "site": 37,
         "kind": "distance",
-        "metres": 385.1
+        "metres": 385.1,
+        "scope": null
       }
     },
     {
@@ -5323,7 +5530,8 @@
         "site": 38,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/360180411",
-        "address": "улица Лобачевского, 102 с1"
+        "address": "улица Лобачевского, 102 с1",
+        "scope": null
       }
     },
     {
@@ -5423,7 +5631,8 @@
         "site": 38,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29292713",
-        "address": "улица Лобачевского, 100 к1"
+        "address": "улица Лобачевского, 100 к1",
+        "scope": null
       }
     },
     {
@@ -5444,7 +5653,8 @@
       "properties": {
         "site": 38,
         "kind": "distance",
-        "metres": 67.3
+        "metres": 67.3,
+        "scope": null
       }
     },
     {
@@ -5552,7 +5762,8 @@
         "site": 39,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/231743082",
-        "address": "Охтинская аллея, 12"
+        "address": "Охтинская аллея, 12",
+        "scope": null
       }
     },
     {
@@ -5573,7 +5784,8 @@
       "properties": {
         "site": 39,
         "kind": "distance",
-        "metres": 189.7
+        "metres": 189.7,
+        "scope": null
       }
     },
     {
@@ -5581,8 +5793,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.842528,
-          55.639872
+          37.843106,
+          55.63974725
         ]
       },
       "properties": {
@@ -5625,7 +5837,8 @@
         "site": 40,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/77435590",
-        "address": "Угрешская улица, 5В"
+        "address": "Угрешская улица, 5В",
+        "scope": "footprint"
       }
     },
     {
@@ -5635,32 +5848,40 @@
         "coordinates": [
           [
             [
-              37.8437349,
-              55.6402521
+              37.8427903,
+              55.6382715
             ],
             [
-              37.8436689,
-              55.6401858
+              37.8427942,
+              55.6383181
             ],
             [
-              37.8423412,
-              55.6406066
+              37.842087,
+              55.6383368
             ],
             [
-              37.8424408,
-              55.6407067
+              37.8420971,
+              55.6384583
             ],
             [
-              37.8427695,
-              55.6406025
+              37.8428046,
+              55.6384395
             ],
             [
-              37.8427359,
-              55.6405688
+              37.8428006,
+              55.6383913
             ],
             [
-              37.8437349,
-              55.6402521
+              37.8434863,
+              55.6383731
+            ],
+            [
+              37.8434763,
+              55.6382533
+            ],
+            [
+              37.8427903,
+              55.6382715
             ]
           ]
         ]
@@ -5668,8 +5889,9 @@
       "properties": {
         "site": 40,
         "kind": "residential",
-        "url": "https://www.openstreetmap.org/way/1227969010",
-        "address": "Угрешский проезд, 3А с2"
+        "url": "https://www.openstreetmap.org/way/57998571",
+        "address": "улица Шама, 1В",
+        "scope": null
       }
     },
     {
@@ -5678,19 +5900,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            37.8432184,
-            55.6398178
+            37.8429936,
+            55.6396767
           ],
           [
-            37.84360378,
-            55.64020644
+            37.8428046,
+            55.6384395
           ]
         ]
       },
       "properties": {
         "site": 40,
         "kind": "distance",
-        "metres": 49.5
+        "metres": 138.3,
+        "scope": "footprint"
       }
     },
     {
@@ -5774,7 +5997,8 @@
         "site": 41,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/39021126",
-        "address": "улица Коштоянца, 47 к1"
+        "address": "улица Коштоянца, 47 к1",
+        "scope": null
       }
     },
     {
@@ -5795,7 +6019,8 @@
       "properties": {
         "site": 41,
         "kind": "distance",
-        "metres": 86.3
+        "metres": 86.3,
+        "scope": null
       }
     },
     {
@@ -5855,7 +6080,8 @@
         "site": 42,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/541666880",
-        "address": "Каширское шоссе, 24 с28"
+        "address": "Каширское шоссе, 24 с28",
+        "scope": null
       }
     },
     {
@@ -5907,7 +6133,8 @@
         "site": 42,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/98396321",
-        "address": "улица Академика Миллионщикова, 33 к1"
+        "address": "улица Академика Миллионщикова, 33 к1",
+        "scope": null
       }
     },
     {
@@ -5928,7 +6155,8 @@
       "properties": {
         "site": 42,
         "kind": "distance",
-        "metres": 514.3
+        "metres": 514.3,
+        "scope": null
       }
     },
     {
@@ -5996,7 +6224,8 @@
         "site": 43,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/91291518",
-        "address": "Бакалинская улица, 48"
+        "address": "Бакалинская улица, 48",
+        "scope": null
       }
     },
     {
@@ -6017,7 +6246,8 @@
       "properties": {
         "site": 43,
         "kind": "distance",
-        "metres": 78.0
+        "metres": 78.0,
+        "scope": null
       }
     },
     {
@@ -6085,7 +6315,8 @@
         "site": 44,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/54608678",
-        "address": "улица Коминтерна, 56"
+        "address": "улица Коминтерна, 56",
+        "scope": null
       }
     },
     {
@@ -6106,7 +6337,8 @@
       "properties": {
         "site": 44,
         "kind": "distance",
-        "metres": 105.0
+        "metres": 105.0,
+        "scope": null
       }
     },
     {
@@ -6166,7 +6398,8 @@
         "site": 45,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/863826913",
-        "address": "Судостроительная улица, 71"
+        "address": "Судостроительная улица, 71",
+        "scope": "footprint"
       }
     },
     {
@@ -6202,7 +6435,8 @@
         "site": 45,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/206875887",
-        "address": ""
+        "address": "",
+        "scope": null
       }
     },
     {
@@ -6223,7 +6457,8 @@
       "properties": {
         "site": 45,
         "kind": "distance",
-        "metres": 36.9
+        "metres": 37.0,
+        "scope": "footprint"
       }
     },
     {
@@ -6287,7 +6522,8 @@
         "site": 46,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29292783",
-        "address": "улица Лобачевского, 92 к1"
+        "address": "улица Лобачевского, 92 к1",
+        "scope": null
       }
     },
     {
@@ -6308,7 +6544,8 @@
       "properties": {
         "site": 46,
         "kind": "distance",
-        "metres": 177.9
+        "metres": 177.9,
+        "scope": null
       }
     },
     {
@@ -6396,7 +6633,8 @@
         "site": 47,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/38544290",
-        "address": "улица Земляной Вал, 27 с2"
+        "address": "улица Земляной Вал, 27 с2",
+        "scope": null
       }
     },
     {
@@ -6417,7 +6655,8 @@
       "properties": {
         "site": 47,
         "kind": "distance",
-        "metres": 77.8
+        "metres": 77.8,
+        "scope": null
       }
     },
     {
@@ -6473,7 +6712,8 @@
         "site": 48,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/1300873577",
-        "address": "улица Яганова, 10"
+        "address": "улица Яганова, 10",
+        "scope": null
       }
     },
     {
@@ -6494,7 +6734,8 @@
       "properties": {
         "site": 48,
         "kind": "distance",
-        "metres": 285.7
+        "metres": 285.7,
+        "scope": null
       }
     },
     {
@@ -6546,7 +6787,8 @@
         "site": 49,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/74207358",
-        "address": "Совхозная улица, 4"
+        "address": "Совхозная улица, 4",
+        "scope": null
       }
     },
     {
@@ -6567,7 +6809,8 @@
       "properties": {
         "site": 49,
         "kind": "distance",
-        "metres": 182.1
+        "metres": 182.1,
+        "scope": null
       }
     },
     {
@@ -6655,7 +6898,8 @@
         "site": 50,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/160827539",
-        "address": "Никулинская улица, 27 к3"
+        "address": "Никулинская улица, 27 к3",
+        "scope": null
       }
     },
     {
@@ -6676,7 +6920,8 @@
       "properties": {
         "site": 50,
         "kind": "distance",
-        "metres": 186.9
+        "metres": 186.9,
+        "scope": null
       }
     },
     {
@@ -6760,7 +7005,8 @@
         "site": 51,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/56166402",
-        "address": "улица Обручева, 54"
+        "address": "улица Обручева, 54",
+        "scope": null
       }
     },
     {
@@ -6796,7 +7042,8 @@
         "site": 51,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/29096407",
-        "address": "улица Обручева, 63"
+        "address": "улица Обручева, 63",
+        "scope": null
       }
     },
     {
@@ -6817,7 +7064,8 @@
       "properties": {
         "site": 51,
         "kind": "distance",
-        "metres": 123.9
+        "metres": 123.9,
+        "scope": null
       }
     },
     {
@@ -6889,7 +7137,8 @@
         "site": 52,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/27505443",
-        "address": "Северный бульвар, 9"
+        "address": "Северный бульвар, 9",
+        "scope": null
       }
     },
     {
@@ -6910,7 +7159,8 @@
       "properties": {
         "site": 52,
         "kind": "distance",
-        "metres": 100.8
+        "metres": 100.8,
+        "scope": null
       }
     },
     {
@@ -7050,7 +7300,8 @@
         "site": 53,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/203252928",
-        "address": "улица Микуцкого, 3"
+        "address": "улица Микуцкого, 3",
+        "scope": null
       }
     },
     {
@@ -7071,7 +7322,8 @@
       "properties": {
         "site": 53,
         "kind": "distance",
-        "metres": 197.5
+        "metres": 197.5,
+        "scope": null
       }
     },
     {
@@ -7123,7 +7375,8 @@
         "site": 54,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/44139230",
-        "address": "Ярославское шоссе, 25 с3"
+        "address": "Ярославское шоссе, 25 с3",
+        "scope": null
       }
     },
     {
@@ -7175,7 +7428,8 @@
         "site": 54,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/42382848",
-        "address": "улица Дудинка, 1"
+        "address": "улица Дудинка, 1",
+        "scope": null
       }
     },
     {
@@ -7196,7 +7450,8 @@
       "properties": {
         "site": 54,
         "kind": "distance",
-        "metres": 196.0
+        "metres": 196.0,
+        "scope": null
       }
     },
     {
@@ -7204,8 +7459,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          92.952392,
-          56.012712
+          92.95229069,
+          56.01285635
         ]
       },
       "properties": {
@@ -7213,6 +7468,43 @@
         "kind": "wash",
         "address": "52 квартал, 8А",
         "status": "Открыта по карте сети"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              92.952168,
+              56.0128842
+            ],
+            [
+              92.9523371,
+              56.0129256
+            ],
+            [
+              92.9524134,
+              56.0128285
+            ],
+            [
+              92.9522434,
+              56.0127882
+            ],
+            [
+              92.952168,
+              56.0128842
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "site": 55,
+        "kind": "footprint",
+        "url": "https://www.openstreetmap.org/way/175551613",
+        "address": "8А",
+        "scope": "footprint"
       }
     },
     {
@@ -7248,7 +7540,8 @@
         "site": 55,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/149508383",
-        "address": "улица 52-й квартал, 8"
+        "address": "улица 52-й квартал, 8",
+        "scope": null
       }
     },
     {
@@ -7257,19 +7550,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            92.952392,
-            56.012712
+            92.9524134,
+            56.0128285
           ],
           [
-            92.95281965,
-            56.01281379
+            92.95274798,
+            56.0129082
           ]
         ]
       },
       "properties": {
         "site": 55,
         "kind": "distance",
-        "metres": 28.9
+        "metres": 22.7,
+        "scope": "footprint"
       }
     },
     {
@@ -7469,7 +7763,8 @@
         "site": 56,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/56759282",
-        "address": "улица 9-й Гвардейской Дивизии, 1"
+        "address": "улица 9-й Гвардейской Дивизии, 1",
+        "scope": null
       }
     },
     {
@@ -7490,7 +7785,8 @@
       "properties": {
         "site": 56,
         "kind": "distance",
-        "metres": 111.7
+        "metres": 111.7,
+        "scope": null
       }
     },
     {
@@ -7542,7 +7838,8 @@
         "site": 57,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/35477823",
-        "address": "Широкая улица, 133/2"
+        "address": "Широкая улица, 133/2",
+        "scope": null
       }
     },
     {
@@ -7563,7 +7860,8 @@
       "properties": {
         "site": 57,
         "kind": "distance",
-        "metres": 76.5
+        "metres": 76.5,
+        "scope": null
       }
     },
     {
@@ -7651,7 +7949,8 @@
         "site": 58,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/171003967",
-        "address": "улица Якова Флиера, 7"
+        "address": "улица Якова Флиера, 7",
+        "scope": null
       }
     },
     {
@@ -7672,7 +7971,8 @@
       "properties": {
         "site": 58,
         "kind": "distance",
-        "metres": 109.9
+        "metres": 109.9,
+        "scope": null
       }
     },
     {
@@ -7756,7 +8056,8 @@
         "site": 59,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/95528247",
-        "address": "3-я Хорошёвская улица, 21 к1 с1"
+        "address": "3-я Хорошёвская улица, 21 к1 с1",
+        "scope": "whole"
       }
     },
     {
@@ -7766,32 +8067,44 @@
         "coordinates": [
           [
             [
-              37.4967836,
-              55.7854495
+              37.4983556,
+              55.7868956
             ],
             [
-              37.4971938,
-              55.7854613
+              37.4984247,
+              55.7868976
             ],
             [
-              37.4980143,
-              55.7854848
+              37.4985269,
+              55.7866816
             ],
             [
-              37.4984245,
-              55.7854966
+              37.4985472,
+              55.7864576
             ],
             [
-              37.4984386,
-              55.7853409
+              37.4983957,
+              55.7864533
             ],
             [
-              37.4967977,
-              55.7852939
+              37.4981408,
+              55.786446
             ],
             [
-              37.4967836,
-              55.7854495
+              37.4981208,
+              55.7866672
+            ],
+            [
+              37.4980998,
+              55.786872
+            ],
+            [
+              37.4981007,
+              55.7868883
+            ],
+            [
+              37.4983556,
+              55.7868956
             ]
           ]
         ]
@@ -7799,8 +8112,9 @@
       "properties": {
         "site": 59,
         "kind": "residential",
-        "url": "https://www.openstreetmap.org/way/417389373",
-        "address": "3-я Хорошёвская улица, 21 к1"
+        "url": "https://www.openstreetmap.org/relation/15040200",
+        "address": "3-я Хорошёвская улица, 23А",
+        "scope": null
       }
     },
     {
@@ -7809,19 +8123,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            37.4994282,
-            55.7860836
+            37.4993471,
+            55.7862255
           ],
           [
-            37.4984245,
-            55.7854966
+            37.4985472,
+            55.7864576
           ]
         ]
       },
       "properties": {
         "site": 59,
         "kind": "distance",
-        "metres": 90.6
+        "metres": 56.4,
+        "scope": "whole"
       }
     },
     {
@@ -7877,7 +8192,8 @@
         "site": 60,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/27737231",
-        "address": "Пятницкое шоссе, 6 к6"
+        "address": "Пятницкое шоссе, 6 к6",
+        "scope": null
       }
     },
     {
@@ -7898,7 +8214,8 @@
       "properties": {
         "site": 60,
         "kind": "distance",
-        "metres": 301.8
+        "metres": 301.8,
+        "scope": null
       }
     },
     {
@@ -7924,104 +8241,105 @@
         "coordinates": [
           [
             [
-              37.4985897,
-              55.8452212
+              37.5004536,
+              55.8452736
             ],
             [
-              37.4983971,
-              55.8451724
+              37.5007046,
+              55.8453139
             ],
             [
-              37.4982999,
-              55.8452932
+              37.5007252,
+              55.8452735
             ],
             [
-              37.4981055,
-              55.8455349
+              37.5007457,
+              55.8452332
             ],
             [
-              37.4980083,
-              55.8456557
+              37.5004947,
+              55.8451929
             ],
             [
-              37.4982009,
-              55.8457045
+              37.5004742,
+              55.8452332
             ],
             [
-              37.4984191,
-              55.8454333
+              37.5004536,
+              55.8452736
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "site": 61,
+        "kind": "footprint",
+        "url": "https://www.openstreetmap.org/way/299332369",
+        "address": "Смольная улица, 4 с2",
+        "scope": "footprint"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.4990507,
+              55.8458972
             ],
             [
-              37.4985621,
-              55.8452555
+              37.499259,
+              55.8459517
             ],
             [
-              37.4986651,
-              55.8452815
+              37.4992942,
+              55.8459093
             ],
             [
-              37.4986516,
-              55.8452982
+              37.4994015,
+              55.8459373
             ],
             [
-              37.4988495,
-              55.8453484
+              37.4997052,
+              55.8455711
             ],
             [
-              37.4988287,
-              55.8453743
+              37.4995942,
+              55.8455421
             ],
             [
-              37.4989045,
-              55.8453936
+              37.4996209,
+              55.8455099
             ],
             [
-              37.4989274,
-              55.8453651
+              37.4994148,
+              55.8454561
             ],
             [
-              37.4991216,
-              55.8454144
+              37.4993294,
+              55.8455591
             ],
             [
-              37.499168,
-              55.8453567
+              37.4992299,
+              55.8455345
             ],
             [
-              37.4991328,
-              55.8453478
+              37.4991346,
+              55.8456514
             ],
             [
-              37.4991923,
-              55.8452739
+              37.4990393,
+              55.8457683
             ],
             [
-              37.4990781,
-              55.8452449
+              37.499137,
+              55.8457932
             ],
             [
-              37.4990463,
-              55.8452844
-            ],
-            [
-              37.498782,
-              55.8452173
-            ],
-            [
-              37.4988068,
-              55.8451866
-            ],
-            [
-              37.4986776,
-              55.8451538
-            ],
-            [
-              37.4986177,
-              55.8452283
-            ],
-            [
-              37.4985897,
-              55.8452212
+              37.4990507,
+              55.8458972
             ]
           ]
         ]
@@ -8029,8 +8347,9 @@
       "properties": {
         "site": 61,
         "kind": "residential",
-        "url": "https://www.openstreetmap.org/way/1092401755",
-        "address": "Смольная улица, 5"
+        "url": "https://www.openstreetmap.org/relation/8909388",
+        "address": "Смольная улица, 7",
+        "scope": null
       }
     },
     {
@@ -8039,19 +8358,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            37.500603,
-            55.845254
+            37.5004536,
+            55.8452736
           ],
           [
-            37.4991923,
-            55.8452739
+            37.4997052,
+            55.8455711
           ]
         ]
       },
       "properties": {
         "site": 61,
         "kind": "distance",
-        "metres": 88.2
+        "metres": 57.4,
+        "scope": "footprint"
       }
     },
     {
@@ -8099,7 +8419,8 @@
         "site": 62,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/1504183369",
-        "address": ""
+        "address": "",
+        "scope": null
       }
     },
     {
@@ -8159,7 +8480,8 @@
         "site": 62,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/42276908",
-        "address": "Куликовская улица, 9 к2"
+        "address": "Куликовская улица, 9 к2",
+        "scope": null
       }
     },
     {
@@ -8180,7 +8502,8 @@
       "properties": {
         "site": 62,
         "kind": "distance",
-        "metres": 235.8
+        "metres": 235.8,
+        "scope": null
       }
     },
     {
@@ -8232,7 +8555,8 @@
         "site": 63,
         "kind": "footprint",
         "url": "https://www.openstreetmap.org/way/1489867374",
-        "address": "Калиновая улица, 1 с1"
+        "address": "Калиновая улица, 1 с1",
+        "scope": "whole"
       }
     },
     {
@@ -8242,24 +8566,166 @@
         "coordinates": [
           [
             [
-              37.7172822,
-              55.534361
+              37.7161855,
+              55.5334605
             ],
             [
-              37.7170515,
-              55.5335125
+              37.7159835,
+              55.5334598
             ],
             [
-              37.7167899,
-              55.5335353
+              37.7155795,
+              55.5334583
             ],
             [
-              37.7170206,
-              55.5343838
+              37.7153776,
+              55.5334576
             ],
             [
-              37.7172822,
-              55.534361
+              37.7153299,
+              55.5334574
+            ],
+            [
+              37.7149931,
+              55.5334561
+            ],
+            [
+              37.7149903,
+              55.5336999
+            ],
+            [
+              37.7149891,
+              55.533807
+            ],
+            [
+              37.7149867,
+              55.5340082
+            ],
+            [
+              37.7149844,
+              55.5342107
+            ],
+            [
+              37.7149831,
+              55.5343226
+            ],
+            [
+              37.7149803,
+              55.5345661
+            ],
+            [
+              37.7151822,
+              55.5345669
+            ],
+            [
+              37.715586,
+              55.5345684
+            ],
+            [
+              37.7157879,
+              55.5345691
+            ],
+            [
+              37.7158223,
+              55.5345692
+            ],
+            [
+              37.7161727,
+              55.5345705
+            ],
+            [
+              37.7161755,
+              55.5343215
+            ],
+            [
+              37.7161767,
+              55.5342197
+            ],
+            [
+              37.7161791,
+              55.5340086
+            ],
+            [
+              37.7161815,
+              55.5338069
+            ],
+            [
+              37.7161827,
+              55.5336987
+            ],
+            [
+              37.7161855,
+              55.5334605
+            ]
+          ],
+          [
+            [
+              37.7152167,
+              55.5335822
+            ],
+            [
+              37.7152964,
+              55.5335825
+            ],
+            [
+              37.7153285,
+              55.5335826
+            ],
+            [
+              37.7153761,
+              55.5335828
+            ],
+            [
+              37.715959,
+              55.5335849
+            ],
+            [
+              37.7159576,
+              55.5336979
+            ],
+            [
+              37.7159541,
+              55.5340078
+            ],
+            [
+              37.7159505,
+              55.5343207
+            ],
+            [
+              37.715949,
+              55.5344445
+            ],
+            [
+              37.7158692,
+              55.5344442
+            ],
+            [
+              37.7158238,
+              55.5344441
+            ],
+            [
+              37.7157894,
+              55.5344439
+            ],
+            [
+              37.7152068,
+              55.5344418
+            ],
+            [
+              37.7152082,
+              55.5343235
+            ],
+            [
+              37.7152118,
+              55.5340091
+            ],
+            [
+              37.7152153,
+              55.5337007
+            ],
+            [
+              37.7152167,
+              55.5335822
             ]
           ]
         ]
@@ -8267,8 +8733,9 @@
       "properties": {
         "site": 63,
         "kind": "residential",
-        "url": "https://www.openstreetmap.org/way/1372301764",
-        "address": "улица Западный квартал, 7 к1"
+        "url": "https://www.openstreetmap.org/relation/10931016",
+        "address": "Калиновая улица, 1",
+        "scope": null
       }
     },
     {
@@ -8277,19 +8744,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            37.7165395,
-            55.53485
+            37.7151331,
+            55.5348432
           ],
           [
-            37.7170206,
-            55.5343838
+            37.71513651,
+            55.53456672
           ]
         ]
       },
       "properties": {
         "site": 63,
         "kind": "distance",
-        "metres": 60.0
+        "metres": 30.8,
+        "scope": "whole"
       }
     },
     {
@@ -8353,7 +8821,8 @@
         "site": 64,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/367344537",
-        "address": "Тарасовская улица, 6"
+        "address": "Тарасовская улица, 6",
+        "scope": null
       }
     },
     {
@@ -8374,7 +8843,8 @@
       "properties": {
         "site": 64,
         "kind": "distance",
-        "metres": 307.1
+        "metres": 307.1,
+        "scope": null
       }
     },
     {
@@ -8462,7 +8932,8 @@
         "site": 65,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/340483234",
-        "address": "проспект Ветеранов, 169 к2"
+        "address": "проспект Ветеранов, 169 к2",
+        "scope": null
       }
     },
     {
@@ -8483,7 +8954,8 @@
       "properties": {
         "site": 65,
         "kind": "distance",
-        "metres": 309.5
+        "metres": 309.5,
+        "scope": null
       }
     },
     {
@@ -8535,7 +9007,8 @@
         "site": 66,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/143368583",
-        "address": "2"
+        "address": "2",
+        "scope": null
       }
     },
     {
@@ -8556,7 +9029,8 @@
       "properties": {
         "site": 66,
         "kind": "distance",
-        "metres": 152.8
+        "metres": 152.8,
+        "scope": null
       }
     },
     {
@@ -8608,7 +9082,8 @@
         "site": 67,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/310341511",
-        "address": "1-й Кабельный проезд, 1"
+        "address": "1-й Кабельный проезд, 1",
+        "scope": null
       }
     },
     {
@@ -8629,7 +9104,8 @@
       "properties": {
         "site": 67,
         "kind": "distance",
-        "metres": 107.3
+        "metres": 107.3,
+        "scope": null
       }
     },
     {
@@ -8646,6 +9122,51 @@
         "kind": "wash",
         "address": "ул. Верхние поля вл.38 к1 ",
         "status": "Скоро открытие или обновление по карте сети"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.77506,
+              55.6670518
+            ],
+            [
+              37.7754993,
+              55.666956
+            ],
+            [
+              37.7754538,
+              55.6668895
+            ],
+            [
+              37.7753795,
+              55.6669057
+            ],
+            [
+              37.7753643,
+              55.6668835
+            ],
+            [
+              37.7749992,
+              55.666963
+            ],
+            [
+              37.77506,
+              55.6670518
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "site": 68,
+        "kind": "footprint",
+        "url": "https://www.openstreetmap.org/way/457880402",
+        "address": "улица Верхние Поля, вл38 к1",
+        "scope": "footprint"
       }
     },
     {
@@ -9117,7 +9638,8 @@
         "site": 68,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/51632085",
-        "address": "улица Верхние Поля, 38 к1"
+        "address": "улица Верхние Поля, 38 к1",
+        "scope": null
       }
     },
     {
@@ -9126,8 +9648,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            37.775173,
-            55.66698
+            37.7749992,
+            55.666963
           ],
           [
             37.774462,
@@ -9138,7 +9660,8 @@
       "properties": {
         "site": 68,
         "kind": "distance",
-        "metres": 50.0
+        "metres": 39.6,
+        "scope": "footprint"
       }
     },
     {
@@ -9190,7 +9713,8 @@
         "site": 69,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/203233083",
-        "address": "Бурнаковская улица, 51"
+        "address": "Бурнаковская улица, 51",
+        "scope": null
       }
     },
     {
@@ -9203,15 +9727,16 @@
             56.340245
           ],
           [
-            43.9170906,
-            56.34044577
+            43.91709068,
+            56.34044591
           ]
         ]
       },
       "properties": {
         "site": 69,
         "kind": "distance",
-        "metres": 66.4
+        "metres": 66.5,
+        "scope": "point"
       }
     },
     {
@@ -9228,6 +9753,43 @@
         "kind": "wash",
         "address": "ул. Ванеева 207А",
         "status": "Скоро открытие или обновление по карте сети"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.0356651,
+              56.2910807
+            ],
+            [
+              44.03576,
+              56.2910818
+            ],
+            [
+              44.0357686,
+              56.2908599
+            ],
+            [
+              44.0356738,
+              56.2908588
+            ],
+            [
+              44.0356651,
+              56.2910807
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "site": 70,
+        "kind": "footprint",
+        "url": "https://www.openstreetmap.org/way/161202015",
+        "address": "улица Ванеева, 207А",
+        "scope": "footprint"
       }
     },
     {
@@ -9295,7 +9857,8 @@
         "site": 70,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/53843401",
-        "address": "улица Ванеева, 108"
+        "address": "улица Ванеева, 108",
+        "scope": null
       }
     },
     {
@@ -9304,19 +9867,20 @@
         "type": "LineString",
         "coordinates": [
           [
-            44.035766,
-            56.290959
+            44.03576,
+            56.2910818
           ],
           [
-            44.03693352,
-            56.29119496
+            44.03686179,
+            56.29130465
           ]
         ]
       },
       "properties": {
         "site": 70,
         "kind": "distance",
-        "metres": 76.7
+        "metres": 72.6,
+        "scope": "footprint"
       }
     },
     {
@@ -9392,7 +9956,8 @@
         "site": 71,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/246476692",
-        "address": "проспект Гагарина, 55"
+        "address": "проспект Гагарина, 55",
+        "scope": null
       }
     },
     {
@@ -9413,7 +9978,8 @@
       "properties": {
         "site": 71,
         "kind": "distance",
-        "metres": 344.6
+        "metres": 344.6,
+        "scope": null
       }
     },
     {
@@ -9465,7 +10031,8 @@
         "site": 72,
         "kind": "residential",
         "url": "https://www.openstreetmap.org/way/38429334",
-        "address": "Комсомольская улица, 5"
+        "address": "Комсомольская улица, 5",
+        "scope": null
       }
     },
     {
@@ -9486,7 +10053,8 @@
       "properties": {
         "site": 72,
         "kind": "distance",
-        "metres": 156.5
+        "metres": 156.5,
+        "scope": null
       }
     }
   ]

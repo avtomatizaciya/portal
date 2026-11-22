@@ -6,7 +6,7 @@ window.portalSites = [
     "address": "г. Химки, Ленинградское шоссе 24Б (возле Хинкальной)",
     "status": "Открыта по карте сети",
     "robots": 2,
-    "posts": null,
+    "posts": 2,
     "point": [
       55.9105929,
       37.4061427
@@ -25,6 +25,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 2,
+      "page": "https://portalwash.ru/himki",
+      "secondary": "https://2gis.ru/khimki/firm/70000001037189227",
+      "criterion": "50",
+      "note": "Рядом есть отдельная мойка самообслуживания. Сеть указывает два бокса для своего объекта."
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D0%B3.%20%D0%A5%D0%B8%D0%BC%D0%BA%D0%B8%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2024%D0%91",
@@ -337,6 +345,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/ttk",
+      "secondary": "https://2gis.ru/moscow/firm/70000001041845042",
+      "criterion": "50"
+    },
     "sitePage": {
       "url": "https://portalwash.ru/ttk",
       "addressMatched": true
@@ -2443,6 +2458,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/privolnaya",
+      "secondary": "https://2gis.ru/moscow/firm/70000001047309699",
+      "criterion": "50"
+    },
     "sitePage": {
       "url": "https://portalwash.ru/privolnaya",
       "addressMatched": true
@@ -2763,6 +2785,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/rublevka91",
+      "secondary": "https://2gis.ru/moscow/firm/70000001045880332",
+      "criterion": "unknown",
+      "note": "Страница сети указывает один бокс, 2ГИС отмечает временное закрытие. Число постов после возобновления работы требует сверки."
+    },
     "sitePage": {
       "url": "https://portalwash.ru/rublevka91",
       "addressMatched": true
@@ -3137,6 +3167,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": null,
+      "page": "https://intelwash.ru/yasenevo",
+      "secondary": "https://2gis.ru/moscow/firm/70000001045880346",
+      "criterion": "unknown",
+      "note": "Адресная страница описывает въезд в бокс без общего числа. На карте указан один робот. Сколько постов оборудовано и работает, неизвестно."
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%8F%D1%81%D0%B5%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2012%D0%90%2C%20%D1%81%D1%82%D1%80.%202",
@@ -3394,7 +3432,7 @@ window.portalSites = [
     "address": "Люблинская улица, 135/1с1",
     "status": "Открыта по карте сети",
     "robots": 1,
-    "posts": null,
+    "posts": 1,
     "point": [
       55.669011,
       37.741396
@@ -3413,6 +3451,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/lublino",
+      "secondary": "https://2gis.ru/moscow/firm/70000001049487165",
+      "criterion": "unknown",
+      "note": "Страница объекта и 2ГИС указывают строение 2. Карта сети привязана к строению 1. Нужно сверить контур и число постов именно на проверяемом адресе."
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D0%9B%D1%8E%D0%B1%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20135/1%D1%811",
@@ -3692,6 +3738,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/lob92",
+      "secondary": "https://2gis.ru/moscow/firm/70000001052355311",
+      "criterion": "50"
+    },
     "sitePage": {
       "url": "https://portalwash.ru/lob92",
       "addressMatched": true
@@ -3879,6 +3932,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/papernika",
+      "secondary": "https://2gis.ru/moscow/firm/70000001052355685",
+      "criterion": "50",
+      "note": "Строение 3 подтверждают адресная страница и 2ГИС."
+    },
     "sitePage": {
       "url": "https://portalwash.ru/papernika",
       "addressMatched": true
@@ -4554,7 +4615,7 @@ window.portalSites = [
     "address": "ул. Каспийская, 20А",
     "status": "Открыта по карте сети",
     "robots": 3,
-    "posts": null,
+    "posts": 3,
     "point": [
       55.625455,
       37.677194
@@ -4573,6 +4634,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 3,
+      "page": "https://portalwash.ru/kaspiyskaya",
+      "secondary": "https://2gis.ru/moscow/firm/70000001067422311",
+      "criterion": "50"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB.%20%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%2C%2020%D0%90",
@@ -4714,7 +4782,7 @@ window.portalSites = [
     "address": "проспект им. газеты Красноярский рабочий, д. 26Г",
     "status": "Открыта по карте сети",
     "robots": 1,
-    "posts": null,
+    "posts": 1,
     "point": [
       56.022014,
       93.009328
@@ -4733,6 +4801,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/krasnoyarsk/rabochiy",
+      "secondary": "https://2gis.ru/krasnoyarsk/firm/70000001068938218",
+      "criterion": "50"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/krasnoyarsk/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%B8%D0%BC.%20%D0%B3%D0%B0%D0%B7%D0%B5%D1%82%D1%8B%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B8%D0%B9%2C%20%D0%B4.%2026%D0%93",
@@ -6043,6 +6118,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 4,
+      "page": "https://portalwash.ru/prishvina",
+      "secondary": "https://2gis.ru/moscow/firm/70000001084041436",
+      "criterion": "unknown",
+      "note": "Указаны четыре бокса и мойка ковриков после выезда. Нужны план постов и сведения об обслуживании автомобилей на прилегающей территории."
+    },
     "sitePage": {
       "url": "https://portalwash.ru/prishvina",
       "addressMatched": true
@@ -6258,6 +6341,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 3,
+      "page": "https://portalwash.ru/butovo",
+      "secondary": "https://2gis.ru/moscow/firm/70000001086183754",
+      "criterion": "unknown",
+      "note": "Указаны три бокса, мойка ковриков и пылесос после выезда. Нужны план постов и сведения об обслуживании автомобилей снаружи."
+    },
     "sitePage": {
       "url": "https://portalwash.ru/news",
       "addressMatched": true
@@ -6633,6 +6724,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 3,
+      "page": "https://portalwash.ru/chertanovo",
+      "secondary": "https://2gis.ru/moscow/firm/70000001087533290",
+      "criterion": "50"
+    },
     "sitePage": {
       "url": "https://portalwash.ru/chertanovo",
       "addressMatched": true
@@ -7427,7 +7525,7 @@ window.portalSites = [
     "address": "улица Лобачевского, 102с1",
     "status": "Открыта по карте сети",
     "robots": 4,
-    "posts": null,
+    "posts": 4,
     "point": [
       55.684782,
       37.479385
@@ -7446,6 +7544,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 4,
+      "page": "https://portalwash.ru/ramenki",
+      "secondary": "https://2gis.ru/moscow/firm/70000001094196878",
+      "criterion": "50"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9B%D0%BE%D0%B1%D0%B0%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%2C%20102%D1%811",
@@ -7852,7 +7957,7 @@ window.portalSites = [
     "address": "Угрешская улица, 5В",
     "status": "Открыта по карте сети",
     "robots": 2,
-    "posts": null,
+    "posts": 2,
     "point": [
       55.639872,
       37.842528
@@ -7873,6 +7978,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 2,
+      "page": "https://portalwash.ru/ugreshskaya",
+      "secondary": "https://2gis.ru/dzerzhinskij/firm/70000001096431512",
+      "criterion": "50"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D0%A3%D0%B3%D1%80%D0%B5%D1%88%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%205%D0%92",
@@ -8032,7 +8144,7 @@ window.portalSites = [
     "address": "ул. Мичуринский Проспект, Олимпийская Деревня, 4к32",
     "status": "Открыта по карте сети",
     "robots": 4,
-    "posts": null,
+    "posts": 4,
     "point": [
       55.673433,
       37.476815
@@ -8051,6 +8163,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 4,
+      "page": "https://portalwash.ru/olimp",
+      "secondary": "https://2gis.ru/moscow/firm/70000001097015713",
+      "criterion": "50"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB.%20%D0%9C%D0%B8%D1%87%D1%83%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%9F%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%20%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F%2C%204%D0%BA32",
@@ -8380,7 +8499,7 @@ window.portalSites = [
     "address": "ул. Бакалинская, 15",
     "status": "Открыта по карте сети",
     "robots": 1,
-    "posts": null,
+    "posts": 1,
     "point": [
       54.714713,
       55.994965
@@ -8399,6 +8518,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/ufa/bacalinskay",
+      "secondary": "https://2gis.ru/ufa/firm/70000001101897353",
+      "criterion": "50"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/ufa/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB.%20%D0%91%D0%B0%D0%BA%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%2C%2015",
@@ -8698,6 +8824,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 2,
+      "page": "https://portalwash.ru/krasnoyarsk/sudostroitelnaya",
+      "secondary": "https://2gis.ru/krasnoyarsk/firm/70000001104290472",
+      "criterion": "50",
+      "note": "В 2ГИС уточнён номер 71/1. Сеть указывает два бокса по той же локации."
+    },
     "sitePage": {
       "url": "https://portalwash.ru/krasnoyarsk/sudostroitelnaya",
       "addressMatched": true
@@ -9016,6 +9150,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 3,
+      "page": "https://portalwash.ru/zemlyanoy",
+      "secondary": "https://2gis.ru/moscow/firm/70000001103027920",
+      "criterion": "50"
+    },
     "sitePage": {
       "url": "https://portalwash.ru/zemlyanoy",
       "addressMatched": true
@@ -10357,7 +10498,7 @@ window.portalSites = [
     "address": "52 квартал, 8А",
     "status": "Открыта по карте сети",
     "robots": 2,
-    "posts": null,
+    "posts": 2,
     "point": [
       56.012712,
       92.952392
@@ -10376,6 +10517,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 2,
+      "page": "https://portalwash.ru/krasnoyarsk/52kvartal",
+      "secondary": "https://2gis.ru/krasnoyarsk/firm/70000001115342748",
+      "criterion": "50"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/krasnoyarsk/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%2052%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB%2C%208%D0%90",
@@ -10774,7 +10922,7 @@ window.portalSites = [
     "address": "ул. Широкая, д. 38, корп. 4",
     "status": "Новая или обновлённая по карте сети",
     "robots": 2,
-    "posts": null,
+    "posts": 2,
     "point": [
       54.993479,
       82.838827
@@ -10793,6 +10941,13 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 2,
+      "page": "https://portalwash.ru/novosibirsk/shirokaya",
+      "secondary": "https://2gis.ru/novosibirsk/firm/70000001110601134",
+      "criterion": "50"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/novosibirsk/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB.%20%D0%A8%D0%B8%D1%80%D0%BE%D0%BA%D0%B0%D1%8F%2C%20%D0%B4.%2038%2C%20%D0%BA%D0%BE%D1%80%D0%BF.%204",
@@ -11093,7 +11248,7 @@ window.portalSites = [
     "address": "3‑я Хорошёвская улица, 21к1с1",
     "status": "Новая или обновлённая по карте сети",
     "robots": 2,
-    "posts": null,
+    "posts": 3,
     "point": [
       55.786156,
       37.499588
@@ -11112,6 +11267,15 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 3,
+      "page": "https://portalwash.ru/horoshevskaya",
+      "secondary": "https://2gis.ru/moscow/firm/70000001110029920",
+      "criterion": "unknown",
+      "note": "Страница указывает три бокса, карта сети показывает два робота. В отзывах встречается два работающих бокса. Актуальное число действующих и оборудованных постов требует подтверждения.",
+      "observation": "https://yandex.com/maps/org/portal/57120477878/reviews/"
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%203%E2%80%91%D1%8F%20%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D1%91%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2021%D0%BA1%D1%811",
@@ -11451,6 +11615,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 2,
+      "page": "https://portalwash.ru/smolnaya",
+      "secondary": "https://2gis.ru/moscow/firm/70000001112335039",
+      "criterion": "unknown",
+      "note": "Адресная страница обещает открытие и указывает два бокса. Сколько постов введено в работу, неизвестно."
+    },
     "sitePage": {
       "url": "https://portalwash.ru/smolnaya",
       "addressMatched": true
@@ -11850,6 +12022,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 3,
+      "page": "https://portalwash.ru/sapronovo",
+      "secondary": "https://2gis.ru/moscow/firm/70000001113042489",
+      "criterion": "unknown",
+      "note": "Указаны три бокса и мойка ковриков после выезда. Для выбора пункта СанПиН нужны фактическое число постов и схема наружных операций."
+    },
     "sitePage": {
       "url": "https://portalwash.ru/sapronovo",
       "addressMatched": true
@@ -12585,7 +12765,7 @@ window.portalSites = [
     "address": "ул. Верхние поля вл.38 к1 ",
     "status": "Скоро открытие или обновление по карте сети",
     "robots": 2,
-    "posts": null,
+    "posts": 2,
     "point": [
       55.66698,
       37.775173
@@ -12605,6 +12785,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 2,
+      "page": "https://portalwash.ru/verhniepolya",
+      "secondary": "https://2gis.ru/moscow/firm/70000001115589598",
+      "criterion": "unknown",
+      "note": "Сеть объявляет скорое открытие и указывает два бокса. 2ГИС показывает временное закрытие. Действующие посты требуют подтверждения."
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/moscow/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB.%20%D0%92%D0%B5%D1%80%D1%85%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%D0%BB%D1%8F%20%D0%B2%D0%BB.38%20%D0%BA1",
@@ -13154,7 +13342,7 @@ window.portalSites = [
     "address": "ул. Бурнаковская 49",
     "status": "Скоро открытие или обновление по карте сети",
     "robots": 2,
-    "posts": null,
+    "posts": 1,
     "point": [
       56.340245,
       43.918104
@@ -13174,6 +13362,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 1,
+      "page": "https://portalwash.ru/nnovgorod/burnakovskaya",
+      "secondary": "https://2gis.ru/n_novgorod/firm/70000001118528560",
+      "criterion": "unknown",
+      "note": "На странице будущей мойки указан один бокс, на карте значок двух роботов. 2ГИС показывает временное закрытие. Фактическая конфигурация неизвестна."
+    },
     "sitePage": {},
     "gis": {
       "search": "https://2gis.ru/n_novgorod/search/%D0%9F%D0%BE%D1%80%D1%82%D0%B0%D0%BB%20%D1%83%D0%BB.%20%D0%91%D1%83%D1%80%D0%BD%D0%B0%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2049",
@@ -13307,6 +13503,14 @@ window.portalSites = [
       "Договор и акт подключения, исполнительная схема производственных и ливневых стоков",
       "По применимости: паспорт очистных и оборотного цикла, декларация, анализы, документ на сброс или документы на вывоз"
     ],
+    "postCheck": {
+      "checked": "2026-11-22",
+      "bays": 2,
+      "page": "https://portalwash.ru/nnovgorod/vaneeva",
+      "secondary": "https://2gis.ru/n_novgorod/firm/70000001118582122",
+      "criterion": "unknown",
+      "note": "Сеть объявляет скорое открытие двух боксов. 2ГИС показывает временное закрытие. Число введённых в работу постов неизвестно."
+    },
     "sitePage": {
       "url": "https://portalwash.ru/nnovgorod/vaneeva",
       "addressMatched": true

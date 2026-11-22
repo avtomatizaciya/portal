@@ -98,6 +98,8 @@ button { cursor: pointer; color: inherit; }
   background: #f4f9f8; box-shadow: 0 2px 10px #102b362e;
 }
 #map-guide-text { margin: 0; }
+.post-assessment { border-left: 3px solid var(--accent); background: #edf6f4; padding: .45rem .6rem; }
+.post-assessment a { display: inline-block; min-height: 24px; margin-right: .45rem; }
 .quick-check { background: #f3f7f8; padding: .35rem .55rem; font-size: .88rem; }
 
 .map-tools { position: absolute; top: .65rem; left: 3.25rem; z-index: 500; }

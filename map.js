@@ -92,6 +92,12 @@ const zonesChecked = site => Object.values(site.zones).every(zone => zone.url &&
   (zone.hits.length || zone.state.startsWith("Пересечения с возвращёнными") ||
    zone.state.startsWith("Открытый слой не вернул")));
 
+const postLabels = {
+  "50": "50 м — предварительный ориентир",
+  "100": "100 м — предварительный ориентир",
+  unknown: "Данных пока не хватает",
+};
+
 const filters = {
   "": {
     title: "Как читать карту",
@@ -109,6 +115,24 @@ const filters = {
     text: "Показаны все адреса с замером 100 м или меньше, включая адреса до 50 м. Федеральный СанПиН даёт ориентир 100 м для моек свыше пяти постов, а для V класса — 50 м. По этой карте число постов и утверждённые границы СЗЗ нужно подтверждать отдельно.",
     source: ["СанПиН, п. 7.1, 12.4.5 и 12.5.7", sanitaryRules],
     match: nearby(100), sortByDistance: true,
+  },
+  szz50: {
+    title: "50 м по опубликованной конфигурации",
+    text: "Сверка охватывает 27 адресов в пределах 100 м до жилья. Здесь показаны мойки с опубликованным числом боксов до пяти, для которых 50 м можно проверить как предварительный ориентир. Условие применения и источник указаны в карточке.",
+    source: ["СанПиН, п. 7.1, 12.5.7 и 12.5.13", sanitaryRules],
+    match: site => site.postCheck?.criterion === "50", sortByDistance: true,
+  },
+  szz100: {
+    title: "100 м при числе моечных постов свыше пяти",
+    text: "По 27 адресам рядом с жильём сведений о шести и более постах не найдено. Поиск по расстоянию «жильё в пределах 100 м» показывает все 27 независимо от числа постов.",
+    source: ["СанПиН, п. 7.1 и 12.4.5", sanitaryRules],
+    match: site => site.postCheck?.criterion === "100", sortByDistance: true,
+  },
+  szzUnknown: {
+    title: "Недостаточно данных для выбора ориентира",
+    text: "Показаны мойки, по которым нужно подтвердить число действующих постов, адрес, открытие или состав работ снаружи. Причина указана в каждой карточке.",
+    source: ["СанПиН, раздел 12", sanitaryRules],
+    match: site => site.postCheck?.criterion === "unknown", sortByDistance: true,
   },
   zones: {
     title: "Есть попадание в официальный слой",
@@ -172,8 +196,39 @@ function shortCheck(site) {
   return zonesChecked(site) ? "в проверенных слоях попаданий нет" : "официальная проверка не завершена";
 }
 
+function postAssessment(site, parent) {
+  const check = site.postCheck;
+  element("h3", "Посты и санитарный ориентир", parent);
+  const block = element("section", null, parent);
+  block.className = "post-assessment";
+  element("strong", postLabels[check.criterion], block);
+  const bays = check.bays == null ? "Число боксов на странице сети не указано." :
+    "Моечных боксов по странице сети: " + check.bays + ".";
+  element("p", bays + " Роботов по значку карты: " + site.robots + ".", block);
+  const distance = site.geometry.nearest.metres;
+  const estimate = "По карте до жилья примерно " + numberInRussian.format(distance) + " м.";
+  element("p", estimate, block);
+  if (check.note) element("p", check.note, block);
+  if (check.criterion === "50") {
+    element("p", "Проверяют фактическое число постов, капитальность здания и работы на улице. Для объектов обслуживания легковых машин с мойкой до двух постов есть отдельные условия.", block);
+    link(block, "СанПиН, п. 7.1 и 12.5.7", sanitaryRules);
+    if (check.bays <= 2) link(block, "П. 12.5.13 — условия для наружных работ", sanitaryRules);
+  } else if (check.criterion === "100") {
+    element("p", "Ориентир 100 м применяется к мойкам свыше пяти постов. Размер СЗЗ уточняют по документам объекта.", block);
+    link(block, "СанПиН, п. 7.1 и 12.4.5", sanitaryRules);
+  } else {
+    link(block, "СанПиН, п. 12.4.5, 12.5.7 и 12.5.13", sanitaryRules);
+  }
+  const sources = element("div", null, block);
+  sources.className = "links";
+  link(sources, "Страница сети", check.page);
+  link(sources, "Карточка 2ГИС", check.secondary);
+  link(sources, "Отзывы о работе боксов", check.observation);
+}
+
 function findings(site, parent) {
-  element("h3", "Что по нормам", parent);
+  const heading = element("h3", "Что по нормам", parent);
+  heading.id = "other-rules";
   const list = element("ul", null, parent);
   list.id = "findings";
   function finding(label, text, rule, url) {
@@ -205,7 +260,7 @@ function findings(site, parent) {
   }
 
   const house = site.geometry.nearest;
-  if (house && house.metres <= 100) {
+  if (!site.postCheck && house && house.metres <= 100) {
     const distance = numberInRussian.format(house.metres);
     const reference = house.metres <= 50 ?
       "Ориентир 50 м применяется к мойкам до пяти постов в капитальном здании без обслуживания машин снаружи." :
@@ -215,13 +270,16 @@ function findings(site, parent) {
       house.metres <= 50 ? "СанПиН, п. 7.1 и 12.5.7" : "СанПиН, п. 7.1 и 12.4.5", sanitaryRules);
   }
 
-  if (site.id === 63) {
+  if (!site.postCheck && site.id === 63) {
     finding("Услуги за пределами бокса",
       "Сеть указывает мойку ковриков после выезда. Для трёх заявленных боксов нужно уточнить число постов и обслуживание на прилегающей территории.",
       "СанПиН, п. 12.5.7 и 12.5.13", sanitaryRules);
   }
 
-  if (!list.children.length) {
+  if (!list.children.length && site.postCheck) {
+    list.remove();
+    parent.querySelector("#other-rules").remove();
+  } else if (!list.children.length) {
     finding("Данных для вывода недостаточно",
       water.url ? "Для оценки водоотведения нужна схема стоков и сведения о точке выпуска." :
       "Официальная проверка зон по адресу отсутствует. Нужны границы ЕГРН и схема стоков.",
@@ -261,6 +319,7 @@ function choose(site) {
   element("p", "Зоны: " + shortCheck(site), quick);
   const gis = element("p", "2ГИС: " + site.gis.state + ". ", quick);
   link(gis, site.gis.url ? "Карточка" : "Поиск по адресу", site.gis.url || site.gis.search);
+  if (site.postCheck) postAssessment(site, detail);
   findings(site, detail);
   const more = element("details", null, detail);
   element("summary", "Данные и источники", more);
@@ -342,7 +401,8 @@ function render() {
     let fact = hasZone(site) ? " · Есть попадание в зону" : "";
     if (setting.sortByDistance) {
       const bays = site.posts == null ? "" : " · боксов по сайту: " + site.posts;
-      fact = " · ≈ " + numberInRussian.format(house.metres) + " м до жилья" + bays;
+      const basis = site.postCheck ? " · " + postLabels[site.postCheck.criterion] : "";
+      fact = " · ≈ " + numberInRussian.format(house.metres) + " м до жилья" + bays + basis;
     } else if (filter.value === "closure") {
       fact = " · " + site.gis.state;
     }

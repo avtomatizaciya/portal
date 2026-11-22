@@ -94,6 +94,40 @@ const measureFrom = {
   whole: "от общего здания",
   footprint: "от контура мойки",
 };
+const sanitaryFindings = {
+  18: {
+    verdict: "Пока замер от точки",
+    missing: "Нужен отдельный контур мойки на АЗС, фактическое число постов и сведения о работах на улице.",
+  },
+  24: {
+    verdict: "Есть признак санитарного риска",
+    missing: "Нужно подтвердить заявленный один пост, капитальность строения, наружные работы и границы обоих объектов.",
+  },
+  32: {
+    verdict: "Пока замер от общего здания",
+    missing: "Нужны границы четырёх заявленных боксов и схема работ с ковриками после выезда. От метки до того же дома 52,7 м.",
+  },
+  35: {
+    verdict: "Пока замер от точки",
+    missing: "Нужны контур боксов, отметки уровней мойки и жилья, число постов и сведения о работах на улице. Замер сделан в горизонтальной проекции.",
+  },
+  45: {
+    verdict: "Есть признак санитарного риска",
+    missing: "Нужно подтвердить жилое назначение здания, отмеченного в OSM как дом, фактическое число постов и места наружных работ.",
+  },
+  55: {
+    verdict: "Есть признак санитарного риска",
+    missing: "Нужно подтвердить границы строения 8А, конфигурацию двух заявленных боксов и наличие наружных работ.",
+  },
+  63: {
+    verdict: "Пока замер от общего здания",
+    missing: "Нужны границы трёх заявленных боксов и схема наружных работ с ковриками. Также нужно установить, к какому объекту относится СЗЗ из слоя РГИС.",
+  },
+  68: {
+    verdict: "Сначала подтвердить работу мойки",
+    missing: "2ГИС отмечал временное закрытие. Нужно подтвердить работу мойки, ввод двух заявленных боксов и наличие наружных работ.",
+  },
+};
 const hasHits = (...ids) => site => ids.some(id => site.zones[id].hits.length);
 const zonesChecked = site => Object.values(site.zones).every(zone => zone.url &&
   (zone.hits.length || zone.state.startsWith("Пересечения с возвращёнными") ||
@@ -205,6 +239,7 @@ function shortCheck(site) {
 
 function postAssessment(site, parent) {
   const check = site.postCheck;
+  const assessment = sanitaryFindings[site.id];
   element("h3", "Посты и санитарный ориентир", parent);
   const block = element("section", null, parent);
   block.className = "post-assessment";
@@ -216,9 +251,25 @@ function postAssessment(site, parent) {
   const from = measureFrom[site.geometry.scope];
   const estimate = "По карте до жилья примерно " + numberInRussian.format(distance) + " м" +
     (from ? " " + from : "") + ".";
-  element("p", estimate, block);
-  if (check.note) element("p", check.note, block);
-  if (check.criterion === "50") {
+  if (!assessment) element("p", estimate, block);
+  if (check.note && !assessment) element("p", check.note, block);
+  if (assessment) {
+    const finding = element("div", null, block);
+    finding.className = "sanitary-finding";
+    element("h4", assessment.verdict, finding);
+    element("p", estimate, finding);
+    element("p", "Проверяем ориентир 50 м по п. 12.5.7 СанПиН при числе постов до пяти включительно, работе в капитальном здании и отсутствии обслуживания машин снаружи.", finding);
+    if (check.bays <= 2) {
+      element("p", "При работах снаружи проверяют п. 12.5.13, если мойка обслуживает легковые автомобили, имеет до двух постов и обходится без малярно-жестяных работ. Ориентир также 50 м.", finding);
+    }
+    element("p", assessment.missing, finding);
+    element("p", "По п. 3.3 СЗЗ считают от источников воздействия или границы площадки. Если СЗЗ установлена, сверяют решение и границы в ЕГРН.", finding);
+    const laws = element("div", null, finding);
+    laws.className = "links";
+    const clauses = check.bays <= 2 ? "3.3, 12.5.7 и 12.5.13" : "3.3 и 12.5.7";
+    link(laws, "СанПиН, п. " + clauses, "https://gostassistent.ru/doc/24725269-5d70-427a-bd77-0416316c19a9");
+    link(laws, "Правила СЗЗ, ПП РФ № 222", zoneRules);
+  } else if (check.criterion === "50") {
     element("p", "Проверяют фактическое число постов, капитальность здания и работы на улице. Для объектов обслуживания легковых машин с мойкой до двух постов есть отдельные условия.", block);
     link(block, "СанПиН, п. 7.1 и 12.5.7", sanitaryRules);
     if (check.bays <= 2) link(block, "П. 12.5.13 — условия для наружных работ", sanitaryRules);

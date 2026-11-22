@@ -100,6 +100,8 @@ button { cursor: pointer; color: inherit; }
 #map-guide-text { margin: 0; }
 .post-assessment { border-left: 3px solid var(--accent); background: #edf6f4; padding: .45rem .6rem; }
 .post-assessment a { display: inline-block; min-height: 24px; margin-right: .45rem; }
+.sanitary-finding { margin: .5rem 0; padding: .45rem .55rem; border-top: 1px solid #bfd5d1; background: #f8fcfb; }
+.sanitary-finding h4 { margin: 0 0 .25rem; font-size: .97rem; }
 .quick-check { background: #f3f7f8; padding: .35rem .55rem; font-size: .88rem; }
 
 .map-tools { position: absolute; top: .65rem; left: 3.25rem; z-index: 500; }

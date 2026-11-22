@@ -83,6 +83,95 @@ const waterCode = "https://www.meteorf.gov.ru/documents/6/30/full/";
 const sanitaryRules = "https://meganorm.ru/mega_doc/dop1/78/postanovlenie_glavnogo_gosudarstvennogo_sanitarnogo_vracha_38785_megainfo/0/postanovlenie_glavnogo_gosudarstvennogo_sanitarnogo_vracha.html";
 const zoneRules = "https://www.consultant.ru/document/cons_doc_LAW_292487/aa8eb2f3aa0fa1b6961d2888895661e728615f2a/";
 
+const rgis = "https://rgis.mosreg.ru/v3/#/map";
+const nspd = "https://nspd.gov.ru/map";
+const numberInRussian = new Intl.NumberFormat("ru", {maximumFractionDigits: 1});
+const nearby = limit => site => (site.geometry.nearest?.metres ?? Infinity) <= limit;
+const hasHits = (...ids) => site => ids.some(id => site.zones[id].hits.length);
+const zonesChecked = site => Object.values(site.zones).every(zone => zone.url &&
+  (zone.hits.length || zone.state.startsWith("Пересечения с возвращёнными") ||
+   zone.state.startsWith("Открытый слой не вернул")));
+
+const filters = {
+  "": {
+    title: "Как читать карту",
+    text: "Выберите, что показать, затем нажмите на точку или адрес. Бордовая точка означает, что в открытых данных обнаружено попадание в зону.",
+    match: () => true,
+  },
+  residential50: {
+    title: "50 м: ориентир для моек V класса",
+    text: "Показаны адреса, где по карте до жилья 50 м или меньше. Федеральный СанПиН относит к V классу мойки до пяти постов внутри капитального здания без обслуживания машин снаружи. Для моек до двух постов с наружными работами есть отдельные условия. Размер зоны конкретной мойки проверяют по документам.",
+    source: ["СанПиН, п. 7.1, 12.5.7 и 12.5.13", sanitaryRules],
+    match: nearby(50), sortByDistance: true,
+  },
+  residential: {
+    title: "100 м: ориентир для моек свыше пяти постов",
+    text: "Показаны все адреса с замером 100 м или меньше, включая адреса до 50 м. Федеральный СанПиН даёт ориентир 100 м для моек свыше пяти постов, а для V класса — 50 м. По этой карте число постов и утверждённые границы СЗЗ нужно подтверждать отдельно.",
+    source: ["СанПиН, п. 7.1, 12.4.5 и 12.5.7", sanitaryRules],
+    match: nearby(100), sortByDistance: true,
+  },
+  zones: {
+    title: "Есть попадание в официальный слой",
+    text: "Показаны адреса, у которых точка или контур пересекает хотя бы одну проверенную зону. Официальные слои Подмосковья проверены по 12 адресам. Номер зоны, вид замера и источник ищите в карточке.",
+    source: ["Геопортал Подмосковья", rgis], match: hasZone,
+  },
+  water: {
+    title: "Водоохранная зона: запрет мойки транспорта",
+    text: "Показаны попадания в водоохранную зону или прибрежную полосу. В водоохранной зоне действует запрет на мойку транспорта. Для вывода по адресу нужно подтвердить действующую границу, расположение бокса и его работу.",
+    source: ["ВК РФ, ст. 65 ч. 15 п. 5", waterCode], match: hasHits("468", "467"),
+  },
+  drinking: {
+    title: "Охрана питьевой воды: важен пояс зоны",
+    text: "Показаны пересечения с зоной санитарной охраны источника питьевой воды. Режим зависит от пояса. Для оценки сброса нужны пояс, схема стоков и место выпуска.",
+    source: ["ВК РФ, ст. 44 ч. 2 и 5", waterCode], match: hasHits("528"),
+  },
+  sanitary: {
+    title: "Санитарно-защитная зона: чей объект и какие условия",
+    text: "Показаны пересечения с СЗЗ из открытого слоя. Зона может относиться к соседнему предприятию. Принадлежность, границы и ограничения проверяют по решению об установлении зоны и ЕГРН.",
+    source: ["ПП РФ № 222, п. 5 и 25", zoneRules], match: hasHits("472"),
+  },
+  nohit: {
+    title: "В проверенных слоях попаданий нет",
+    text: "Показаны адреса, по которым получен пригодный ответ для всех выбранных слоёв Подмосковья. Срез может содержать зоны рядом без пересечения или вернуть пустой список. Для подтверждения отсутствия ограничений сверяют ЕГРН и действующие акты.",
+    source: ["Геопортал Подмосковья", rgis], match: site => zonesChecked(site) && !hasZone(site),
+  },
+  unverified: {
+    title: "Проверка зон ещё не выполнена полностью",
+    text: "Показаны адреса, для которых нет результата по всем необходимым официальным слоям. Эти адреса требуют отдельной проверки в НСПД или региональной системе.",
+    source: ["НСПД", nspd], match: site => !zonesChecked(site),
+  },
+  closure: {
+    title: "2ГИС показал отметку о закрытии",
+    text: "Показаны карточки с явной отметкой о временном или постоянном закрытии на дату сверки. Текущую работу мойки уточняйте по её карточке 2ГИС и странице сети.",
+    source: ["Открыть 2ГИС", "https://2gis.ru/"], match: site => site.gis.state.startsWith("Закрыта"),
+  },
+  missing: {
+    title: "Карточку 2ГИС не удалось подтвердить",
+    text: "По адресу не удалось подтвердить подходящую карточку 2ГИС. Статус работы по справочнику неизвестен. В карточке есть ссылка для повторного поиска.",
+    source: ["Открыть 2ГИС", "https://2gis.ru/"], match: site => !site.gis.url,
+  },
+  archive: {
+    title: "Адрес найден только в резервном списке",
+    text: "Адрес сохранился в резервных данных сайта сети. Текущий статус и принадлежность сети требуют повторной сверки.",
+    source: ["Карта сети", "https://portalwash.ru/adress"], match: site => !site.inTable,
+  },
+};
+
+function explainFilter(setting) {
+  document.querySelector("#map-guide-title").textContent = setting.title;
+  for (const panel of ["#filter-help", "#map-guide-text"]) {
+    const help = document.querySelector(panel);
+    help.replaceChildren(element("p", setting.text));
+    if (setting.source) link(help, ...setting.source);
+  }
+}
+
+function shortCheck(site) {
+  const hits = Object.values(site.zones).filter(zone => zone.hits.length).map(zone => zone.label);
+  if (hits.length) return hits.map(label => label.toLowerCase()).join(", ");
+  return zonesChecked(site) ? "в проверенных слоях попаданий нет" : "официальная проверка не завершена";
+}
+
 function findings(site, parent) {
   element("h3", "Что по нормам", parent);
   const list = element("ul", null, parent);
@@ -117,7 +206,7 @@ function findings(site, parent) {
 
   const house = site.geometry.nearest;
   if (house && house.metres <= 100) {
-    const distance = new Intl.NumberFormat("ru", {maximumFractionDigits: 1}).format(house.metres);
+    const distance = numberInRussian.format(house.metres);
     const reference = house.metres <= 50 ?
       "Ориентир 50 м применяется к мойкам до пяти постов в капитальном здании без обслуживания машин снаружи." :
       "Ориентир 100 м применяется к мойкам свыше пяти постов.";
@@ -167,6 +256,11 @@ function choose(site) {
   detail.replaceChildren();
   element("h2", site.town + " · " + site.address, detail);
   element("p", "Точка " + site.id + " · Проверено " + site.checked, detail).className = "meta";
+  const quick = element("div", null, detail);
+  quick.className = "quick-check";
+  element("p", "Зоны: " + shortCheck(site), quick);
+  const gis = element("p", "2ГИС: " + site.gis.state + ". ", quick);
+  link(gis, site.gis.url ? "Карточка" : "Поиск по адресу", site.gis.url || site.gis.search);
   findings(site, detail);
   const more = element("details", null, detail);
   element("summary", "Данные и источники", more);
@@ -218,28 +312,25 @@ function choose(site) {
   document.querySelector("#detail-panel").scrollTop = 0;
 }
 
-function fit() {
+function fitVisible() {
   if (!visible.length) return;
   pendingBounds = {bounds: L.latLngBounds(visible.map(site => site.point)).pad(.15), maxZoom: 13};
-  showPanel("map");
+  syncMap();
 }
 
 function render() {
   marks.clearLayers();
   results.replaceChildren();
   const query = search.value.toLowerCase().trim().replaceAll("ё", "е");
+  const setting = filters[filter.value];
+  explainFilter(setting);
   visible = sites.filter(site => {
     const text = [site.address, site.town, site.city, site.id].join(" ").toLowerCase().replaceAll("ё", "е");
-    if (!text.includes(query) || city.value && site.city !== city.value) return false;
-    switch (filter.value) {
-      case "zones": return hasZone(site);
-      case "closure": return site.gis.state.startsWith("Закрыта");
-      case "missing": return !site.gis.url;
-      case "archive": return !site.inTable;
-      case "residential": return site.geometry.nearest && site.geometry.nearest.metres <= 100;
-      default: return true;
-    }
+    return text.includes(query) && (!city.value || site.city === city.value) && setting.match(site);
   });
+  if (setting.sortByDistance) {
+    visible.sort((a, b) => a.geometry.nearest.metres - b.geometry.nearest.metres);
+  }
   for (const site of visible) {
     const item = element("li", null, results);
     const button = element("button", null, item);
@@ -247,8 +338,15 @@ function render() {
     button.dataset.id = site.id;
     button.setAttribute("aria-current", String(active === site.id));
     element("span", site.address, button).className = "addr";
-    const flag = hasZone(site) ? " · Попадание в слой РГИС" : "";
-    element("span", site.town + " · " + site.id + flag, button).className = "meta";
+    const house = site.geometry.nearest;
+    let fact = hasZone(site) ? " · Есть попадание в зону" : "";
+    if (setting.sortByDistance) {
+      const bays = site.posts == null ? "" : " · боксов по сайту: " + site.posts;
+      fact = " · ≈ " + numberInRussian.format(house.metres) + " м до жилья" + bays;
+    } else if (filter.value === "closure") {
+      fact = " · " + site.gis.state;
+    }
+    element("span", site.town + " · " + site.id + fact, button).className = "meta";
     button.addEventListener("click", () => choose(site));
     const appearance = hasZone(site) ? "site-marker rgis" : !site.inTable ? "site-marker archive" : "site-marker";
     const label = site.town + " · " + site.address;
@@ -272,8 +370,15 @@ function render() {
 for (const group of [...new Set(sites.map(site => site.city))].sort()) {
   element("option", group, city).value = group;
 }
-for (const control of [search, city, filter]) control.addEventListener("input", render);
-document.querySelector("#fit").addEventListener("click", fit);
+search.addEventListener("input", render);
+for (const control of [city, filter]) control.addEventListener("change", () => {
+  render();
+  fitVisible();
+});
+document.querySelector("#fit").addEventListener("click", () => {
+  showPanel("map");
+  fitVisible();
+});
 expand.addEventListener("click", () => setFullMap(!workspace.classList.contains("full-map")));
 for (const button of panelButtons) button.addEventListener("click", () => showPanel(button.dataset.panel));
 function closeDetail() {
@@ -305,4 +410,4 @@ function openLinkedSite() {
 
 window.addEventListener("hashchange", openLinkedSite);
 render();
-if (!openLinkedSite()) fit();
+if (!openLinkedSite()) fitVisible();

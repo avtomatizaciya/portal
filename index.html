@@ -8,10 +8,10 @@
 <meta name="referrer" content="no-referrer">
 <title>Карта автомоек «Портал»</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-<link rel="stylesheet" href="map.css?v=5c49a959e984">
+<link rel="stylesheet" href="map.css?v=230fa0d27776">
 <script defer src="leaflet/leaflet.js"></script>
 <script defer src="data.js?v=bd7e6699ecc9"></script>
-<script defer src="map.js?v=8ca3267c80ca"></script>
+<script defer src="map.js?v=0819da36230f"></script>
 </head>
 <body class="map-app">
 <header>
@@ -28,15 +28,28 @@
       <label>Адрес или номер <input id="search" type="search" placeholder="Например, Носовихинское"></label>
       <div class="filter-row">
         <label>Группа на сайте <select id="city"><option value="">Вся сеть</option></select></label>
-        <label>Сверка <select id="filter">
-          <option value="">Все записи</option>
-          <option value="zones">Попадание в слой РГИС</option>
-          <option value="residential">Жильё до 100 м</option>
-          <option value="closure">Закрытие в 2ГИС</option>
-          <option value="missing">Карточка 2ГИС не подтверждена</option>
-          <option value="archive">Нет в текущей таблице сети</option>
+        <label>Что показать <select id="filter" aria-describedby="filter-help">
+          <option value="">Все адреса</option>
+          <optgroup label="Расстояние до жилья">
+            <option value="residential50">Жильё в пределах 50 м</option>
+            <option value="residential">Жильё в пределах 100 м</option>
+          </optgroup>
+          <optgroup label="Охранные зоны">
+            <option value="zones">Есть попадание в зону</option>
+            <option value="water">Водоохранная зона или полоса</option>
+            <option value="drinking">Зона охраны питьевой воды</option>
+            <option value="sanitary">Санитарно-защитная зона</option>
+            <option value="nohit">Проверено, попаданий нет</option>
+            <option value="unverified">Зоны ещё не проверены</option>
+          </optgroup>
+          <optgroup label="Статус адреса">
+            <option value="closure">Закрытие отмечено в 2ГИС</option>
+            <option value="missing">Карточка 2ГИС не подтверждена</option>
+            <option value="archive">Только в резервном списке сети</option>
+          </optgroup>
         </select></label>
       </div>
+      <div id="filter-help" class="filter-help"></div>
       <div class="actions"><span id="visible" role="status"></span><button type="button" id="fit">Показать все найденные</button></div>
     </div>
     <ol id="results" aria-label="Список адресов"></ol>
@@ -46,12 +59,18 @@
     <div class="map-tools">
       <button type="button" id="expand" aria-pressed="false">Развернуть карту</button>
     </div>
-    <div id="legend" aria-label="Условные обозначения">
-      <span><i class="flag"></i>Попадание в слой РГИС</span>
-      <span><i class="wash"></i>Мойка</span>
-      <span><i class="home"></i>Жилое здание по OSM</span>
-      <span><i class="distance"></i>Линия замера</span>
-    </div>
+    <details id="map-guide">
+      <summary id="map-guide-title">Как читать карту</summary>
+      <div class="map-guide-popover">
+        <div id="map-guide-text" class="filter-help"></div>
+        <div id="legend" aria-label="Условные обозначения">
+          <span><i class="flag"></i>Есть попадание в официальный слой</span>
+          <span><i class="wash"></i>Мойка</span>
+          <span><i class="home"></i>Жилое здание по OSM</span>
+          <span><i class="distance"></i>Линия замера</span>
+        </div>
+      </div>
+    </details>
   </section>
   <section id="detail-panel" aria-label="Карточка автомойки">
     <button type="button" id="close-detail">Закрыть карточку</button>

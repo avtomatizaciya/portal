@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Карта автомоек «Портал»</title>
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="map.css">
+<script defer src="leaflet/leaflet.js"></script>
+<script defer src="data.js"></script>
+<script defer src="map.js"></script>
+</head>
+<body>
+<header>
+  <div><h1>Карта автомоек «Портал»</h1><p id="summary"></p></div>
+  <nav aria-label="Файлы проекта">
+    <a href="registry.csv" download>Реестр CSV</a>
+    <a href="geometry.geojson" download>GeoJSON</a>
+    <a href="method.html">Источники и метод</a>
+  </nav>
+</header>
+<main>
+  <aside>
+    <div class="filters">
+      <label>Адрес или номер <input id="search" type="search" placeholder="Например, Носовихинское"></label>
+      <div class="filter-row">
+        <label>Группа на сайте <select id="city"><option value="">Вся сеть</option></select></label>
+        <label>Сверка <select id="filter">
+          <option value="">Все записи</option>
+          <option value="zones">Попадание в слой РГИС</option>
+          <option value="residential">Жильё до 100 м</option>
+          <option value="closure">Закрытие в 2ГИС</option>
+          <option value="missing">Карточка 2ГИС не подтверждена</option>
+          <option value="archive">Нет в текущей таблице сети</option>
+        </select></label>
+      </div>
+      <div class="actions"><span id="visible" role="status"></span><button type="button" id="fit">Показать все найденные</button></div>
+    </div>
+    <ol id="results" aria-label="Список адресов"></ol>
+  </aside>
+  <section class="map-section" aria-label="Карта и карточка автомойки">
+    <div id="map" aria-label="Интерактивная карта"></div>
+    <div id="legend" aria-label="Условные обозначения">
+      <span><i class="flag"></i>Попадание в слой РГИС</span>
+      <span><i class="wash"></i>Мойка</span>
+      <span><i class="home"></i>Жилое здание по OSM</span>
+      <span><i class="distance"></i>Линия замера</span>
+    </div>
+    <article id="detail" aria-live="polite"><p>Выберите мойку. Карточка покажет расстояние, геометрию проверки и ссылки на источники.</p></article>
+  </section>
+</main>
+</body>
+</html>

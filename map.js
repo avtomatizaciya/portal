@@ -312,6 +312,24 @@ function fieldAssessment(site, parent) {
   link(refs, "НСПД", nspd);
 }
 
+function szzAssessment(check, parent) {
+  element("h3", "Решение о СЗЗ и попадание жилья", parent);
+  const block = element("section", null, parent);
+  block.className = "post-assessment szz-assessment";
+  element("p", "Проверено " + check.checked, block).className = "meta";
+  element("p", check.decision, block);
+  element("p", check.housing, block);
+  if (check.note) element("p", check.note, block);
+  element("p", "Границы зон НСПД не удалось получить. В открытых слоях городской карты отдельный слой СЗЗ не найден.", block);
+  const refs = element("div", null, block);
+  refs.className = "links";
+  for (const source of check.links) link(refs, ...source);
+  link(refs, "Реестры Роспотребнадзора", "https://24.rospotrebnadzor.ru/content/1682/");
+  link(refs, "Реестр заключений на проекты", "https://fp.crc.ru/doc/?type=max");
+  link(refs, "Интерактивная карта Красноярска", "https://web-gis.admkrsk.ru/");
+  link(refs, "Публичная кадастровая карта НСПД", nspd);
+}
+
 function findings(site, parent) {
   const heading = element("h3", "Что по нормам", parent);
   heading.id = "other-rules";
@@ -408,6 +426,7 @@ function choose(site) {
   const gis = element("p", "2ГИС: " + site.gis.state + ". ", quick);
   link(gis, site.gis.url ? "Карточка" : "Поиск по адресу", site.gis.url || site.gis.search);
   if (site.postCheck) postAssessment(site, detail);
+  if (site.szzCheck) szzAssessment(site.szzCheck, detail);
   if (site.fieldCheck) fieldAssessment(site, detail);
   findings(site, detail);
   const more = element("details", null, detail);
